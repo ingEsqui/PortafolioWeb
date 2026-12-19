@@ -34,7 +34,7 @@ jobs:
 
       - name: Configurar GitHub Pages
         run: |
-          sed -i 's|<base href="/" />|<base href="/Portafolio/" />|' publish/wwwroot/index.html
+          sed -i 's|<base href="/" />|<base href="/PortafolioWeb/" />|' publish/wwwroot/index.html
           cp publish/wwwroot/index.html publish/wwwroot/404.html
           touch publish/wwwroot/.nojekyll
 
