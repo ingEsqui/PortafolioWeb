@@ -1,0 +1,154 @@
+﻿@page "/contacto"
+
+@using PortafolioWeb.Model
+@using Microsoft.AspNetCore.Components.Forms
+
+@inject NavigationManager Navigation
+
+<PageTitle>Contacto | Jesús López Ariza</PageTitle>
+
+<div class="contact-page">
+
+    <div class="contact-container">
+
+        <div class="contact-navigation">
+
+            <a href="/" class="contact-back">
+                ← Volver al inicio
+            </a>
+
+        </div>
+
+        <div class="contact-header">
+
+            <span class="contact-badge">
+                HABLEMOS
+            </span>
+
+            <h1>Envíame un mensaje</h1>
+
+            <p>
+                ¿Tienes alguna propuesta laboral,
+                proyecto o deseas ponerte en contacto conmigo?
+            </p>
+
+        </div>
+
+        <div class="contact-layout">
+
+            <div class="contact-info-card">
+
+                <h2>Información de contacto</h2>
+
+                <p>
+                    Estoy interesado en colaborar
+                    en proyectos de desarrollo de software
+                    y soluciones empresariales.
+                </p>
+
+                <div class="contact-detail">
+
+                    <div>
+                        <h4>Correo electrónico</h4>
+
+                        <a href="mailto:ariza.developer@gmail.com">
+                            ariza.developer@gmail.com
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="contact-form-card">
+
+                <h2>Formulario de contacto</h2>
+
+                <EditForm Model="@contact"
+                          OnValidSubmit="@SendMessage">
+
+                    <DataAnnotationsValidator />
+
+                    <div class="contact-field">
+
+                        <label>Nombre completo</label>
+
+                        <InputText class="contact-input"
+                                   @bind-Value="contact.Name" />
+
+                        <ValidationMessage For="@(() => contact.Name)" />
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label>Correo electrónico</label>
+
+                        <InputText type="email"
+                                   class="contact-input"
+                                   @bind-Value="contact.Email" />
+
+                        <ValidationMessage For="@(() => contact.Email)" />
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label>Asunto</label>
+
+                        <InputText class="contact-input"
+                                   @bind-Value="contact.Subject" />
+
+                        <ValidationMessage For="@(() => contact.Subject)" />
+
+                    </div>
+
+                    <div class="contact-field">
+
+                        <label>Mensaje</label>
+
+                        <InputTextArea class="contact-textarea"
+                                       @bind-Value="contact.Message" />
+
+                        <ValidationMessage For="@(() => contact.Message)" />
+
+                    </div>
+
+                    <button type="submit"
+                            class="contact-submit">
+
+                        Preparar correo
+
+                    </button>
+
+                </EditForm>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@code {
+
+    private ContactMessage contact = new();
+
+    private void SendMessage()
+    {
+        string subject = Uri.EscapeDataString(contact.Subject);
+
+        string body = Uri.EscapeDataString(
+            $"Nombre: {contact.Name}\n" +
+            $"Correo: {contact.Email}\n\n" +
+            $"Mensaje:\n{contact.Message}"
+        );
+
+        string mailto =
+            $"mailto:ariza.developer@gmail.com" +
+            $"?subject={subject}&body={body}";
+
+        Navigation.NavigateTo(mailto);
+    }
+}

@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET
+bin/
+obj/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Secretos
+secrets.json
+appsettings.Development.json
+
+# Respaldo de Git
+.git-respaldo/

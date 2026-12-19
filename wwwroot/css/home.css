@@ -1,0 +1,255 @@
+﻿body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #101828;
+    color: white;
+}
+
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 80px;
+    padding-bottom: 100px;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    max-width: 1300px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.hero-wrapper {
+    width: 100%;
+    max-width: 1300px;
+}
+
+.profile-image {
+    width: 320px;
+    height: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 3px solid #38bdf8;
+    box-shadow: 0 15px 40px rgba(56,189,248,.3);
+    transition: .4s;
+}
+
+    .profile-image:hover {
+        transform: translateY(-8px) scale(1.02);
+    }
+
+    .profile-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+.hero-text h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero-text h2 {
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #d1d5db;
+}
+
+.badge-role {
+    background: #38bdf8;
+    padding: 10px 18px;
+    border-radius: 30px;
+    color: #000;
+    font-weight: bold;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #38bdf8;
+    color: black;
+}
+
+    .btn-primary:hover {
+        background: #0ea5e9;
+    }
+
+.btn-secondary {
+    border: 2px solid white;
+    color: white;
+}
+
+.about-section {
+    padding: 80px;
+    background: #f8fafc;
+}
+
+
+.about-card {
+    width: 95%;
+    margin-top: 50px;
+    background: rgba(255,255,255,.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 20px;
+    padding: 35px;
+    color: white;
+}
+
+    .about-card h3 {
+        color: #38bdf8;
+        margin-bottom: 15px;
+    }
+
+    .about-card h4 {
+        color: mediumturquoise;
+        margin-bottom: 15px;
+        font-size: 1.9rem;
+    }
+
+    .about-card p {
+        font-size: 1.3rem;
+    }
+
+.skills-section {
+    padding: 80px;
+    background: #111827;
+}
+
+    .skills-section h2 {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: #1f2937;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+    .skill-card:hover {
+        transform: translateY(-5px);
+        background: #0284c7;
+    }
+
+
+.main-layout {
+    width: 95%;
+    max-width: 1800px;
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    gap: 40px;
+}
+
+.left-panel {
+    width: 100%;
+}
+
+.right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-card {
+    background: rgba(255,255,255,.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 20px;
+    padding: 25px;
+}
+
+    .info-card h3 {
+        color: #38bdf8;
+        margin-bottom: 15px;
+    }
+
+    .info-card ul {
+        padding-left: 20px;
+    }
+
+.hero-content {
+    width: 100%;
+    max-width: none;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-wrapper {
+    width: 100%;
+}
+
+.about-card {
+    margin-top: 40px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+    .contact-item i {
+        width: 45px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #a34f58;
+        color: white;
+        border-radius: 50%;
+        font-size: 1.4rem;
+    }
+
+
+.skill-link,
+.skill-link:link,
+.skill-link:visited {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+    .skill-link:hover {
+        color: white;
+        text-decoration: none;
+        background: #0284c7;
+    }
