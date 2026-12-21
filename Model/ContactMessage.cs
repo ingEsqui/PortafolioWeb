@@ -17,8 +17,11 @@ namespace PortafolioWeb.Model
         public string Subject { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Escribe un mensaje.")]
-        [StringLength(3000, MinimumLength = 10,
-            ErrorMessage = "El mensaje debe tener entre 10 y 3000 caracteres.")]
+        [StringLength(
+            3000,
+            MinimumLength = 10,
+            ErrorMessage = "El mensaje debe tener entre 10 y 3000 caracteres."
+        )]
         public string Message { get; set; } = string.Empty;
     }
 }

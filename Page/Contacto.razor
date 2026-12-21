@@ -2,8 +2,9 @@
 
 @using PortafolioWeb.Model
 @using Microsoft.AspNetCore.Components.Forms
+@using Microsoft.JSInterop
 
-@inject NavigationManager Navigation
+@inject IJSRuntime JS
 
 <PageTitle>Contacto | Jesús López Ariza</PageTitle>
 
@@ -11,6 +12,7 @@
 
     <div class="contact-container">
 
+        <!-- NAVEGACIÓN -->
         <div class="contact-navigation">
 
             <a href="./" class="contact-back">
@@ -19,6 +21,8 @@
 
         </div>
 
+
+        <!-- ENCABEZADO -->
         <div class="contact-header">
 
             <span class="contact-badge">
@@ -30,36 +34,67 @@
             <p>
                 ¿Tienes alguna propuesta laboral,
                 proyecto o deseas ponerte en contacto conmigo?
+
+                Completa el siguiente formulario
+                y con gusto revisaré tu mensaje.
             </p>
 
         </div>
 
+
+        <!-- CONTENIDO -->
         <div class="contact-layout">
 
+            <!-- INFORMACIÓN -->
             <div class="contact-info-card">
 
                 <h2>Información de contacto</h2>
 
                 <p>
                     Estoy interesado en colaborar
-                    en proyectos de desarrollo de software
-                    y soluciones empresariales.
+                    en proyectos de desarrollo de software,
+                    aplicaciones empresariales
+                    y soluciones tecnológicas.
                 </p>
 
                 <div class="contact-detail">
 
+                    <span class="contact-detail-icon">✉</span>
+
                     <div>
+
                         <h4>Correo electrónico</h4>
 
                         <a href="mailto:ariza.developer@gmail.com">
                             ariza.developer@gmail.com
                         </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <span class="contact-detail-icon">⌘</span>
+
+                    <div>
+
+                        <h4>Especialidad</h4>
+
+                        <p>
+                            Desarrollo Full Stack,
+                            .NET, Blazor y SQL Server.
+                        </p>
+
                     </div>
 
                 </div>
 
             </div>
 
+
+            <!-- FORMULARIO -->
             <div class="contact-form-card">
 
                 <h2>Formulario de contacto</h2>
@@ -69,55 +104,96 @@
 
                     <DataAnnotationsValidator />
 
+                    <!-- NOMBRE -->
                     <div class="contact-field">
 
-                        <label>Nombre completo</label>
+                        <label for="contact-name">
+                            Nombre completo
+                        </label>
 
-                        <InputText class="contact-input"
+                        <InputText id="contact-name"
+                                   class="contact-input"
+                                   placeholder="Tu nombre completo"
+                                   maxlength="100"
                                    @bind-Value="contact.Name" />
 
                         <ValidationMessage For="@(() => contact.Name)" />
 
                     </div>
 
+
+                    <!-- CORREO -->
                     <div class="contact-field">
 
-                        <label>Correo electrónico</label>
+                        <label for="contact-email">
+                            Correo electrónico
+                        </label>
 
-                        <InputText type="email"
+                        <InputText id="contact-email"
+                                   type="email"
                                    class="contact-input"
+                                   placeholder="correo@ejemplo.com"
                                    @bind-Value="contact.Email" />
 
                         <ValidationMessage For="@(() => contact.Email)" />
 
                     </div>
 
+
+                    <!-- ASUNTO -->
                     <div class="contact-field">
 
-                        <label>Asunto</label>
+                        <label for="contact-subject">
+                            Asunto
+                        </label>
 
-                        <InputText class="contact-input"
+                        <InputText id="contact-subject"
+                                   class="contact-input"
+                                   placeholder="Motivo del mensaje"
+                                   maxlength="150"
                                    @bind-Value="contact.Subject" />
 
                         <ValidationMessage For="@(() => contact.Subject)" />
 
                     </div>
 
+
+                    <!-- MENSAJE -->
                     <div class="contact-field">
 
-                        <label>Mensaje</label>
+                        <label for="contact-message">
+                            Mensaje
+                        </label>
 
-                        <InputTextArea class="contact-textarea"
+                        <InputTextArea id="contact-message"
+                                       class="contact-textarea"
+                                       placeholder="Escribe tu mensaje..."
+                                       maxlength="3000"
                                        @bind-Value="contact.Message" />
 
                         <ValidationMessage For="@(() => contact.Message)" />
 
                     </div>
 
-                    <button type="submit"
-                            class="contact-submit">
 
-                        Preparar correo
+                    <!-- CONFIRMACIÓN -->
+                    @if (!string.IsNullOrEmpty(statusMessage))
+                    {
+                        <div class="contact-alert @(success ? "contact-success" : "contact-error")"
+                             role="status">
+
+                            @statusMessage
+
+                        </div>
+                    }
+
+
+                    <!-- BOTÓN ENVIAR -->
+                    <button type="submit"
+                            class="contact-submit"
+                            disabled="@isSending">
+
+                        @(isSending ? "Enviando mensaje..." : "Enviar mensaje")
 
                     </button>
 
@@ -131,24 +207,56 @@
 
 </div>
 
+
 @code {
 
     private ContactMessage contact = new();
 
-    private void SendMessage()
+    private bool isSending = false;
+
+    private bool success = false;
+
+    private string statusMessage = string.Empty;
+
+
+    private async Task SendMessage()
     {
-        string subject = Uri.EscapeDataString(contact.Subject);
+        if (isSending)
+            return;
 
-        string body = Uri.EscapeDataString(
-            $"Nombre: {contact.Name}\n" +
-            $"Correo: {contact.Email}\n\n" +
-            $"Mensaje:\n{contact.Message}"
-        );
+        isSending = true;
 
-        string mailto =
-            $"mailto:ariza.developer@gmail.com" +
-            $"?subject={subject}&body={body}";
+        success = false;
 
-        Navigation.NavigateTo(mailto);
+        statusMessage = string.Empty;
+
+        try
+        {
+            await JS.InvokeAsync<bool>(
+                "emailService.sendEmail",
+                contact.Name,
+                contact.Email,
+                contact.Subject,
+                contact.Message
+            );
+
+            success = true;
+
+            statusMessage =
+                "Tu mensaje se envió correctamente. ¡Gracias por contactarme!";
+
+            contact = new ContactMessage();
+        }
+        catch (Exception)
+        {
+            success = false;
+
+            statusMessage =
+                "No fue posible enviar el mensaje. Inténtalo nuevamente.";
+        }
+        finally
+        {
+            isSending = false;
+        }
     }
 }
