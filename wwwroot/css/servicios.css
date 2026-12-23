@@ -1367,3 +1367,309 @@
         animation-duration: 0.01ms !important;
     }
 }
+
+/* ==========================================
+   ARIZA DEVELOPER
+   UNIFICAR COLORES DE SERVICIOS
+   CON HOME, EXPERIENCIA Y PROYECTOS
+========================================== */
+
+/* FONDO PRINCIPAL */
+
+.servicios-page {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* HERO */
+
+.servicios-hero {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+    .servicios-hero h1 {
+        color: white;
+    }
+
+        .servicios-hero h1 span {
+            background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+    .servicios-hero p {
+        color: #d1d5db;
+    }
+
+/* ETIQUETAS */
+
+.hero-badge,
+.section-label {
+    color: #38bdf8;
+}
+
+.hero-badge {
+    background: rgba(56, 189, 248, 0.10);
+    border-color: rgba(56, 189, 248, 0.35);
+}
+
+/* BOTONES PRINCIPALES */
+
+.btn-primary-custom {
+    background: #38bdf8;
+    color: #000;
+}
+
+    .btn-primary-custom:hover {
+        background: #0ea5e9;
+        color: #000;
+    }
+
+.btn-secondary-custom {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    color: white;
+}
+
+    .btn-secondary-custom:hover {
+        border-color: #38bdf8;
+        color: #38bdf8;
+    }
+
+/* BOTÓN REGRESAR */
+
+.servicios-back-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    color: white;
+}
+
+    .servicios-back-btn:hover {
+        background: #38bdf8;
+        border-color: #38bdf8;
+        color: #000;
+    }
+
+/* FONDOS DE SECCIONES */
+
+.catalogo-section,
+.proceso-section,
+.cotizacion-section {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.planes-section,
+.faq-section,
+.beneficios-section {
+    background: transparent;
+}
+
+/* ENCABEZADOS */
+
+.section-header h2,
+.cotizacion-content h2 {
+    color: white;
+}
+
+.section-header p,
+.cotizacion-content p {
+    color: #d1d5db;
+}
+
+/* TARJETAS PRINCIPALES */
+
+.beneficio-card,
+.servicio-card,
+.plan-card,
+.proceso-card,
+.faq-container details {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+    /* EFECTO DE TARJETAS */
+
+    .servicio-card:hover,
+    .plan-card:hover,
+    .beneficio-card:hover,
+    .proceso-card:hover {
+        border-color: #38bdf8;
+    }
+
+    /* TEXTOS DE TARJETAS */
+
+    .beneficio-card p,
+    .servicio-descripcion,
+    .plan-card p,
+    .proceso-card p,
+    .faq-container details p {
+        color: #d1d5db;
+    }
+
+    .servicio-card h3,
+    .beneficio-card h3,
+    .plan-card h3,
+    .proceso-card h3 {
+        color: white;
+    }
+
+/* PRECIOS */
+
+.servicio-precio strong {
+    color: #38bdf8;
+}
+
+.servicio-precio span,
+.servicio-precio small,
+.servicio-tiempo {
+    color: #cbd5e1;
+}
+
+/* CARACTERÍSTICAS */
+
+.servicio-features li,
+.plan-card li {
+    color: #e5e7eb;
+}
+
+/* BOTÓN VER DETALLES */
+
+.btn-detalles {
+    background: rgba(56, 189, 248, 0.10);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: #38bdf8;
+}
+
+    .btn-detalles:hover {
+        background: #38bdf8;
+        border-color: #38bdf8;
+        color: #000;
+    }
+
+/* PLAN DESTACADO */
+
+.plan-destacado {
+    border: 2px solid #38bdf8;
+    box-shadow: 0 0 35px rgba(56, 189, 248, 0.12);
+}
+
+.plan-badge {
+    background: #38bdf8;
+    color: #000;
+}
+
+/* BOTONES DE PLANES */
+
+.btn-plan {
+    background: rgba(56, 189, 248, 0.10);
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+}
+
+    .btn-plan:hover {
+        background: #38bdf8;
+        color: #000;
+    }
+
+/* PROCESO */
+
+.proceso-numero {
+    color: #38bdf8;
+}
+
+/* PREGUNTAS FRECUENTES */
+
+.faq-container summary {
+    color: white;
+}
+
+.faq-container details[open] {
+    border-color: #38bdf8;
+}
+
+/* MODAL DE SERVICIOS */
+
+.modal-overlay {
+    background: rgba(0, 0, 0, 0.85);
+}
+
+.modal-servicio {
+    background: #1e293b;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+    .modal-servicio h2,
+    .modal-servicio h3 {
+        color: white;
+    }
+
+.modal-descripcion {
+    color: #d1d5db;
+}
+
+.modal-icon {
+    color: #38bdf8;
+}
+
+/* INFORMACIÓN DEL MODAL */
+
+.modal-info div {
+    background: #0f172a;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.modal-info span {
+    color: #cbd5e1;
+}
+
+.modal-info strong {
+    color: #38bdf8;
+}
+
+/* FUNCIONALIDADES DEL MODAL */
+
+.modal-features li {
+    color: #e5e7eb;
+}
+
+/* BOTÓN CERRAR */
+
+.modal-close {
+    color: #cbd5e1;
+}
+
+    .modal-close:hover {
+        color: #38bdf8;
+    }
+
+/* NOTAS */
+
+.precios-nota,
+.cotizacion-email {
+    color: #94a3b8;
+}
+
+/* ==========================================
+   AJUSTES PARA DISPOSITIVOS TÁCTILES
+========================================== */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .servicio-card:hover,
+    .plan-card:hover,
+    .beneficio-card:hover,
+    .proceso-card:hover {
+        transform: none;
+    }
+
+    .btn-primary-custom,
+    .btn-secondary-custom,
+    .btn-detalles,
+    .btn-plan {
+        min-height: 48px;
+    }
+}
