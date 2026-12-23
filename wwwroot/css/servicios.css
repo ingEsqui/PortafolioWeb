@@ -1,71 +1,127 @@
-﻿/* ==========================
-   CONFIGURACIÓN GENERAL
-========================== */
-
-.servicios-page {
-    background: #080f1f;
-    color: #f8fafc;
+﻿.servicios-page {
+    --bg-start: #0f172a;
+    --bg-end: #1e293b;
+    --accent: #38bdf8;
+    --accent-hover: #0ea5e9;
+    --text: #ffffff;
+    --text-secondary: #d1d5db;
+    --text-soft: #cbd5e1;
+    --card-bg: rgba(255, 255, 255, 0.08);
+    --card-border: rgba(255, 255, 255, 0.15);
+    width: 100%;
+    min-width: 0;
     min-height: 100vh;
+    color: var(--text);
+    background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
     font-family: 'Segoe UI', sans-serif;
 }
 
-    .servicios-page * {
+    .servicios-page *,
+    .servicios-page *::before,
+    .servicios-page *::after {
         box-sizing: border-box;
     }
 
-    .servicios-page button,
-    .servicios-page a {
-        transition: all .25s ease;
+    .servicios-page h1,
+    .servicios-page h2,
+    .servicios-page h3,
+    .servicios-page p,
+    .servicios-page li {
+        overflow-wrap: break-word;
     }
 
     .servicios-page a {
         text-decoration: none;
     }
 
-/* ==========================
-   HERO
-========================== */
+    .servicios-page button,
+    .servicios-page a {
+        transition: background-color .25s ease, border-color .25s ease, color .25s ease, transform .25s ease;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+        .servicios-page button:focus-visible,
+        .servicios-page a:focus-visible,
+        .servicios-page summary:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+.servicios-back-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 30px 25px 0;
+}
+
+.servicios-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 11px 20px;
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+    .servicios-back-btn:hover {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #000;
+        transform: translateX(-4px);
+    }
+
+    .servicios-back-btn span {
+        font-size: 20px;
+        line-height: 1;
+    }
 
 .servicios-hero {
     text-align: center;
-    padding: 65px 20px 100px;
-    background: radial-gradient( circle at 50% 20%, rgba(37, 99, 235, .20), transparent 55% ), #080f1f;
+    padding: 65px 20px 45px;
+    background: transparent;
 }
 
 .hero-badge {
     display: inline-block;
+    max-width: 100%;
     padding: 9px 20px;
-    background: rgba(37, 99, 235, .12);
-    border: 1px solid rgba(59, 130, 246, .35);
+    margin-bottom: 25px;
+    background: rgba(56, 189, 248, .1);
+    border: 1px solid rgba(56, 189, 248, .35);
     border-radius: 30px;
-    color: #60a5fa;
+    color: var(--accent);
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
-    margin-bottom: 25px;
+    line-height: 1.5;
 }
 
 .servicios-hero h1 {
-    font-size: clamp(36px, 5vw, 64px);
     max-width: 900px;
-    margin: auto;
+    margin: 0 auto;
+    color: white;
+    font-size: clamp(36px, 5vw, 64px);
     font-weight: 800;
     line-height: 1.15;
 }
 
     .servicios-hero h1 span {
         display: block;
-        background: linear-gradient( 90deg, #38bdf8, #3b82f6, #818cf8 );
+        background: linear-gradient(90deg, #38bdf8, #0ea5e9);
         -webkit-background-clip: text;
         background-clip: text;
         -webkit-text-fill-color: transparent;
     }
 
 .servicios-hero p {
-    color: #94a3b8;
-    font-size: 18px;
     max-width: 700px;
     margin: 28px auto 35px;
+    color: var(--text-secondary);
+    font-size: 18px;
     line-height: 1.8;
 }
 
@@ -79,54 +135,78 @@
 .btn-primary-custom,
 .btn-secondary-custom {
     display: inline-flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
+    min-height: 48px;
     padding: 14px 28px;
     border-radius: 10px;
     font-weight: 600;
+    text-align: center;
 }
 
 .btn-primary-custom {
-    background: linear-gradient(135deg, #2563eb, #0284c7);
-    color: white;
+    background: var(--accent);
+    color: #000;
 }
 
     .btn-primary-custom:hover {
-        background: linear-gradient(135deg, #1d4ed8, #0369a1);
-        color: white;
+        background: var(--accent-hover);
+        color: #000;
         transform: translateY(-3px);
     }
 
 .btn-secondary-custom {
-    color: #e2e8f0;
-    border: 1px solid #334155;
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, .2);
+    color: white;
 }
 
     .btn-secondary-custom:hover {
-        border-color: #3b82f6;
-        color: #60a5fa;
+        border-color: var(--accent);
+        color: var(--accent);
     }
 
-/* ==========================
-   BENEFICIOS
-========================== */
+.beneficio-card,
+.servicio-card,
+.plan-card,
+.proceso-card,
+.faq-container details {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 18px;
+    color: white;
+    backdrop-filter: blur(10px);
+}
+
+.beneficio-card,
+.servicio-card,
+.plan-card,
+.proceso-card {
+    min-width: 0;
+}
+
+    .beneficio-card:hover,
+    .servicio-card:hover,
+    .plan-card:hover,
+    .proceso-card:hover {
+        border-color: var(--accent);
+    }
 
 .beneficios-section {
-    padding: 0 20px 90px;
+    padding: 0 20px 65px;
+    background: transparent;
 }
 
 .beneficios-grid {
-    max-width: 1250px;
-    margin: auto;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
+    max-width: 1250px;
+    margin: 0 auto;
+    align-items: stretch;
 }
 
 .beneficio-card {
-    background: #111c30;
-    border: 1px solid #233249;
-    border-radius: 16px;
     padding: 25px;
 }
 
@@ -142,14 +222,11 @@
 }
 
 .beneficio-card p {
+    color: var(--text-secondary);
     font-size: 14px;
     line-height: 1.7;
-    color: #94a3b8;
+    margin-bottom: 0;
 }
-
-/* ==========================
-   SECCIONES
-========================== */
 
 .catalogo-section,
 .planes-section,
@@ -158,60 +235,60 @@
     padding: 90px 20px;
 }
 
+.catalogo-section,
+.proceso-section,
+.cotizacion-section {
+    background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+}
+
+.planes-section,
+.faq-section {
+    background: transparent;
+}
+
 .section-header {
     text-align: center;
     margin-bottom: 55px;
 }
 
 .section-label {
-    color: #38bdf8;
+    color: var(--accent);
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
 }
 
 .section-header h2 {
+    color: white;
     font-size: clamp(28px, 4vw, 40px);
     font-weight: 800;
     margin: 15px 0;
 }
 
 .section-header p {
-    color: #94a3b8;
     max-width: 650px;
-    margin: auto;
+    margin: 0 auto;
+    color: var(--text-secondary);
     line-height: 1.8;
-}
-
-/* ==========================
-   SERVICIOS
-========================== */
-
-.catalogo-section {
-    background: #0b1527;
 }
 
 .servicios-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 22px;
     max-width: 1300px;
-    margin: auto;
+    margin: 0 auto;
 }
 
 .servicio-card {
-    background: #111e33;
-    border: 1px solid #26364e;
-    border-radius: 18px;
-    padding: 25px;
     display: flex;
     flex-direction: column;
-    transition: .3s;
+    padding: 25px;
+    transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
 }
 
     .servicio-card:hover {
         transform: translateY(-7px);
-        border-color: #3b82f6;
         box-shadow: 0 15px 35px rgba(0, 0, 0, .25);
     }
 
@@ -227,7 +304,7 @@
 }
 
 .servicio-descripcion {
-    color: #94a3b8;
+    color: var(--text-secondary);
     font-size: 14px;
     line-height: 1.7;
     min-height: 72px;
@@ -239,24 +316,24 @@
 
     .servicio-precio span {
         display: block;
-        color: #94a3b8;
+        color: var(--text-soft);
         font-size: 12px;
     }
 
     .servicio-precio strong {
-        color: #38bdf8;
+        color: var(--accent);
         font-size: 27px;
         font-weight: 800;
     }
 
     .servicio-precio small {
-        color: #94a3b8;
+        color: var(--text-soft);
         font-size: 12px;
     }
 
 .servicio-tiempo {
+    color: var(--text-soft);
     font-size: 13px;
-    color: #cbd5e1;
     margin-bottom: 20px;
 }
 
@@ -268,27 +345,30 @@
 }
 
     .servicio-features li {
+        color: #e5e7eb;
         font-size: 13px;
-        color: #cbd5e1;
         margin-bottom: 11px;
     }
 
 .btn-detalles {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     width: 100%;
+    min-height: 48px;
     padding: 12px 15px;
-    background: rgba(37, 99, 235, .12);
-    color: #60a5fa;
-    border: 1px solid #2563eb;
+    background: rgba(56, 189, 248, .1);
+    border: 1px solid rgba(56, 189, 248, .35);
     border-radius: 9px;
+    color: var(--accent);
     font-weight: 600;
     cursor: pointer;
-    display: flex;
-    justify-content: space-between;
 }
 
     .btn-detalles:hover {
-        background: #2563eb;
-        color: white;
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #000;
     }
 
 .precios-nota {
@@ -297,34 +377,28 @@
     color: #94a3b8;
     text-align: center;
     font-size: 13px;
+    line-height: 1.7;
 }
 
-/* ==========================
-   PLANES
-========================== */
-
 .planes-grid {
-    max-width: 1150px;
-    margin: auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
+    max-width: 1150px;
+    margin: 0 auto;
     align-items: stretch;
 }
 
 .plan-card {
-    background: #111e33;
-    border: 1px solid #26364e;
-    border-radius: 18px;
-    padding: 35px 28px;
     position: relative;
     display: flex;
     flex-direction: column;
+    padding: 35px 28px;
 }
 
 .plan-destacado {
-    border: 2px solid #3b82f6;
-    box-shadow: 0 0 35px rgba(37, 99, 235, .12);
+    border: 2px solid var(--accent);
+    box-shadow: 0 0 35px rgba(56, 189, 248, .12);
 }
 
 .plan-badge {
@@ -332,12 +406,12 @@
     top: -15px;
     left: 50%;
     transform: translateX(-50%);
-    background: #2563eb;
-    color: white;
+    padding: 8px 15px;
+    background: var(--accent);
+    border-radius: 20px;
+    color: #000;
     font-size: 11px;
     font-weight: 700;
-    padding: 8px 15px;
-    border-radius: 20px;
     white-space: nowrap;
 }
 
@@ -352,64 +426,56 @@
 }
 
 .plan-card p {
-    color: #94a3b8;
+    color: var(--text-secondary);
     line-height: 1.7;
     min-height: 75px;
 }
 
 .plan-card ul {
     padding: 0;
-    list-style: none;
     margin: 20px 0 30px;
+    list-style: none;
     flex-grow: 1;
 }
 
 .plan-card li {
-    margin-bottom: 15px;
+    color: #e5e7eb;
     font-size: 14px;
-    color: #cbd5e1;
+    margin-bottom: 15px;
 }
 
 .btn-plan {
     display: block;
+    min-height: 48px;
     padding: 13px;
-    border: 1px solid #3b82f6;
+    background: rgba(56, 189, 248, .1);
+    border: 1px solid var(--accent);
     border-radius: 9px;
-    text-align: center;
-    color: #60a5fa;
+    color: var(--accent);
     font-weight: 600;
+    text-align: center;
 }
 
     .btn-plan:hover {
-        background: #2563eb;
-        color: white;
+        background: var(--accent);
+        color: #000;
     }
 
-/* ==========================
-   PROCESO
-========================== */
-
-.proceso-section {
-    background: #0b1527;
-}
-
 .proceso-grid {
-    max-width: 1200px;
-    margin: auto;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 .proceso-card {
-    background: #111e33;
     padding: 30px;
     border-radius: 15px;
-    border: 1px solid #26364e;
 }
 
 .proceso-numero {
-    color: #3b82f6;
+    color: var(--accent);
     font-size: 35px;
     font-weight: 800;
 }
@@ -420,63 +486,57 @@
 }
 
 .proceso-card p {
-    color: #94a3b8;
+    color: var(--text-secondary);
     font-size: 14px;
     line-height: 1.7;
 }
 
-/* ==========================
-   FAQ
-========================== */
-
 .faq-container {
     max-width: 850px;
-    margin: auto;
+    margin: 0 auto;
 }
 
     .faq-container details {
-        background: #111e33;
-        border: 1px solid #26364e;
-        border-radius: 12px;
-        margin-bottom: 15px;
         padding: 20px 25px;
+        margin-bottom: 15px;
+        border-radius: 12px;
     }
 
+        .faq-container details[open] {
+            border-color: var(--accent);
+        }
+
     .faq-container summary {
-        cursor: pointer;
+        color: white;
         font-weight: 600;
-        color: #f1f5f9;
+        cursor: pointer;
     }
 
     .faq-container details p {
-        color: #94a3b8;
+        color: var(--text-secondary);
         margin-top: 18px;
         line-height: 1.8;
     }
 
-/* ==========================
-   COTIZACIÓN
-========================== */
-
 .cotizacion-section {
     padding: 100px 20px;
     text-align: center;
-    background: radial-gradient( circle, rgba(37, 99, 235, .20), transparent 65% ), #0b1527;
 }
 
 .cotizacion-content {
     max-width: 750px;
-    margin: auto;
+    margin: 0 auto;
 }
 
     .cotizacion-content h2 {
+        color: white;
         font-size: clamp(30px, 4vw, 45px);
         font-weight: 800;
         margin: 20px 0;
     }
 
     .cotizacion-content p {
-        color: #94a3b8;
+        color: var(--text-secondary);
         font-size: 17px;
         line-height: 1.8;
         margin-bottom: 30px;
@@ -485,61 +545,67 @@
 .cotizacion-email {
     display: block;
     margin-top: 20px;
-    color: #64748b;
+    color: #94a3b8;
     font-size: 14px;
 }
-
-/* ==========================
-   MODAL
-========================== */
 
 .modal-overlay {
     position: fixed;
     inset: 0;
-    background: rgba(0, 0, 0, .85);
+    z-index: 9999;
     display: flex;
     align-items: center;
     justify-content: center;
-    z-index: 9999;
     padding: 20px;
+    background: rgba(0, 0, 0, .85);
 }
 
 .modal-servicio {
-    background: #111e33;
-    border: 1px solid #334155;
-    border-radius: 20px;
+    position: relative;
     width: 100%;
     max-width: 650px;
     max-height: 90vh;
     overflow-y: auto;
     padding: 35px;
-    position: relative;
+    background: #1e293b;
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    color: white;
 }
 
 .modal-close {
     position: absolute;
-    right: 20px;
     top: 20px;
+    right: 20px;
+    min-width: 44px;
+    min-height: 44px;
     background: transparent;
-    color: #94a3b8;
     border: none;
+    color: var(--text-soft);
     font-size: 23px;
     cursor: pointer;
 }
 
+    .modal-close:hover {
+        color: var(--accent);
+    }
+
 .modal-icon {
+    color: var(--accent);
     font-size: 40px;
     margin-bottom: 20px;
 }
 
 .modal-servicio h2 {
+    color: white;
     font-size: 28px;
     font-weight: 800;
     margin-bottom: 15px;
+    padding-right: 25px;
 }
 
 .modal-descripcion {
-    color: #94a3b8;
+    color: var(--text-secondary);
     line-height: 1.7;
 }
 
@@ -551,235 +617,42 @@
 
     .modal-info div {
         flex: 1;
-        background: #0b1527;
+        min-width: 0;
         padding: 17px;
+        background: #0f172a;
+        border: 1px solid rgba(255, 255, 255, .1);
         border-radius: 10px;
     }
 
     .modal-info span {
         display: block;
-        color: #94a3b8;
+        color: var(--text-soft);
         font-size: 12px;
         margin-bottom: 8px;
     }
 
     .modal-info strong {
-        color: #38bdf8;
+        color: var(--accent);
         font-size: 17px;
     }
 
 .modal-servicio h3 {
+    color: white;
     font-size: 18px;
     margin-bottom: 20px;
 }
 
 .modal-features {
-    list-style: none;
     padding: 0;
     margin-bottom: 30px;
+    list-style: none;
 }
 
     .modal-features li {
-        color: #cbd5e1;
-        margin-bottom: 13px;
+        color: #e5e7eb;
         font-size: 14px;
+        margin-bottom: 13px;
     }
-
-/* ==========================
-   RESPONSIVE
-========================== */
-
-@media (max-width: 1100px) {
-
-    .servicios-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .beneficios-grid,
-    .proceso-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 768px) {
-
-    .servicios-hero {
-        padding: 75px 20px;
-    }
-
-        .servicios-hero p {
-            font-size: 16px;
-        }
-
-    .servicios-grid,
-    .planes-grid,
-    .beneficios-grid,
-    .proceso-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .catalogo-section,
-    .planes-section,
-    .proceso-section,
-    .faq-section {
-        padding: 65px 18px;
-    }
-
-    .servicio-card h3,
-    .servicio-descripcion {
-        min-height: auto;
-    }
-
-    .plan-card p {
-        min-height: auto;
-    }
-
-    .modal-servicio {
-        padding: 25px 20px;
-    }
-
-    .modal-info {
-        flex-direction: column;
-    }
-
-    .hero-actions {
-        flex-direction: column;
-        align-items: center;
-    }
-
-        .hero-actions a {
-            width: 100%;
-            max-width: 300px;
-        }
-}
-
-/* ==========================
-   BOTÓN VOLVER AL INICIO
-========================== */
-
-.servicios-back-container {
-    max-width: 1300px;
-    margin: 0 auto;
-    padding: 30px 25px 0;
-}
-
-.servicios-back-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 11px 20px;
-    background: rgba(37, 99, 235, 0.10);
-    border: 1px solid rgba(59, 130, 246, 0.35);
-    border-radius: 10px;
-    color: #93c5fd;
-    font-size: 14px;
-    font-weight: 600;
-    text-decoration: none;
-    transition: all 0.3s ease;
-}
-
-    .servicios-back-btn:hover {
-        background: #2563eb;
-        border-color: #2563eb;
-        color: white;
-        transform: translateX(-4px);
-    }
-
-    .servicios-back-btn span {
-        font-size: 20px;
-        line-height: 1;
-    }
-
-@media (max-width: 768px) {
-    .servicios-back-container {
-        padding: 20px 18px 0;
-    }
-
-    .servicios-back-btn {
-        padding: 10px 15px;
-        font-size: 13px;
-    }
-}
-
-/* ==========================================
-   RESPONSIVE PROFESIONAL - ARIZA DEVELOPER
-========================================== */
-
-/* CONFIGURACIÓN GENERAL */
-
-.servicios-page {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    overflow-x: clip;
-}
-
-    .servicios-page *,
-    .servicios-page *::before,
-    .servicios-page *::after {
-        box-sizing: border-box;
-    }
-
-    .servicios-page img,
-    .servicios-page video {
-        max-width: 100%;
-        height: auto;
-    }
-
-    .servicios-page h1,
-    .servicios-page h2,
-    .servicios-page h3,
-    .servicios-page p,
-    .servicios-page li {
-        overflow-wrap: break-word;
-    }
-
-    .servicios-page button,
-    .servicios-page a {
-        -webkit-tap-highlight-color: transparent;
-    }
-
-        .servicios-page button:focus-visible,
-        .servicios-page a:focus-visible,
-        .servicios-page summary:focus-visible {
-            outline: 3px solid #38bdf8;
-            outline-offset: 3px;
-        }
-
-/* ==========================================
-   ESCRITORIO GRANDE
-========================================== */
-
-@media (min-width: 1440px) {
-
-    .servicios-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        max-width: 1400px;
-        gap: 25px;
-    }
-
-    .beneficios-grid,
-    .proceso-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-
-    .planes-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .servicios-hero {
-        padding: 85px 24px 105px;
-    }
-
-    .servicio-card {
-        padding: 28px;
-    }
-}
-
-/* ==========================================
-   LAPTOP
-   1024px - 1439px
-========================================== */
 
 @media (min-width: 1024px) and (max-width: 1439px) {
 
@@ -790,12 +663,10 @@
 
     .beneficios-grid,
     .proceso-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 15px;
     }
 
     .planes-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 18px;
     }
 
@@ -808,15 +679,10 @@
     }
 }
 
-/* ==========================================
-   TABLET
-   768px - 1023px
-========================================== */
-
 @media (min-width: 768px) and (max-width: 1023px) {
 
     .servicios-hero {
-        padding: 70px 30px 75px;
+        padding: 70px 30px 35px;
     }
 
         .servicios-hero h1 {
@@ -829,24 +695,16 @@
             max-width: 600px;
         }
 
-    .servicios-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
-    }
-
+    .servicios-grid,
     .beneficios-grid,
-    .proceso-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 18px;
-    }
-
+    .proceso-grid,
     .planes-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
     }
 
-    .plan-destacado {
-        grid-column: auto;
+    .beneficios-section {
+        padding-bottom: 55px;
     }
 
     .catalogo-section,
@@ -856,84 +714,64 @@
         padding: 75px 28px;
     }
 
-    .servicio-card {
-        padding: 25px;
+    .servicio-card h3,
+    .servicio-descripcion {
+        min-height: 0;
     }
-
-        .servicio-card h3,
-        .servicio-descripcion {
-            min-height: 0;
-        }
 
     .modal-servicio {
         max-width: 600px;
     }
 }
 
-/* ==========================================
-   CELULARES
-   HASTA 767px
-========================================== */
-
 @media (max-width: 767px) {
-
-    /* CONTENEDOR PRINCIPAL */
 
     .servicios-page {
         font-size: 14px;
     }
 
-    /* BOTÓN REGRESAR */
+    /* NAVEGACIÓN */
 
     .servicios-back-container {
         padding: 18px 16px 0;
     }
 
     .servicios-back-btn {
-        min-height: 44px;
         padding: 10px 15px;
         border-radius: 12px;
         font-size: 13px;
     }
 
-    /* HERO TIPO APP */
+    /* HERO */
 
     .servicios-hero {
-        padding: 45px 20px 60px;
-        text-align: center;
+        padding: 45px 20px 30px;
     }
 
     .hero-badge {
-        max-width: 100%;
         padding: 9px 13px;
         font-size: 10px;
         letter-spacing: 1.2px;
-        line-height: 1.5;
     }
 
     .servicios-hero h1 {
+        max-width: 500px;
         font-size: clamp(29px, 7.5vw, 40px);
         line-height: 1.2;
-        max-width: 500px;
-        margin: 0 auto;
     }
 
         .servicios-hero h1 span {
-            display: block;
             margin-top: 8px;
         }
 
     .servicios-hero p {
+        max-width: 440px;
+        margin: 22px auto 28px;
         font-size: 15px;
         line-height: 1.75;
-        margin: 22px auto 28px;
-        max-width: 440px;
     }
 
-    /* BOTONES PRINCIPALES */
-
     .hero-actions {
-        display: flex;
         flex-direction: column;
         align-items: stretch;
         gap: 12px;
@@ -943,21 +781,15 @@
 
         .hero-actions a {
             width: 100%;
-            max-width: none;
-            min-height: 48px;
             padding: 14px 18px;
             border-radius: 12px;
-            font-size: 14px;
         }
 
-    /* BENEFICIOS */
-
     .beneficios-section {
-        padding: 0 16px 55px;
+        padding: 0 16px 45px;
     }
 
     .beneficios-grid {
-        display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
     }
@@ -965,7 +797,6 @@
     .beneficio-card {
         padding: 17px 14px;
         border-radius: 15px;
-        min-width: 0;
     }
 
     .beneficio-icon {
@@ -982,10 +813,7 @@
     .beneficio-card p {
         font-size: 12px;
         line-height: 1.6;
-        margin: 0;
     }
-
-    /* SECCIONES */
 
     .catalogo-section,
     .planes-section,
@@ -1006,7 +834,6 @@
     .section-header h2 {
         font-size: clamp(25px, 6vw, 32px);
         line-height: 1.25;
-        margin: 12px 0;
     }
 
     .section-header p {
@@ -1014,26 +841,16 @@
         line-height: 1.7;
     }
 
-    /* CATÁLOGO DE SERVICIOS */
-
     .servicios-grid {
-        display: grid;
         grid-template-columns: minmax(0, 1fr);
         gap: 17px;
         max-width: 500px;
-        margin: 0 auto;
     }
 
     .servicio-card {
         padding: 23px;
         border-radius: 20px;
-        min-width: 0;
-        box-shadow: 0 8px 25px rgba(0, 0, 0, .12);
     }
-
-        .servicio-card:hover {
-            transform: none;
-        }
 
     .servicio-icon {
         font-size: 36px;
@@ -1044,12 +861,9 @@
         font-size: 20px;
         min-height: 0;
         line-height: 1.35;
-        margin-bottom: 12px;
     }
 
     .servicio-descripcion {
-        font-size: 14px;
-        line-height: 1.7;
         min-height: 0;
         margin-bottom: 12px;
     }
@@ -1063,7 +877,6 @@
         }
 
     .servicio-tiempo {
-        font-size: 13px;
         margin-bottom: 18px;
     }
 
@@ -1072,98 +885,51 @@
     }
 
         .servicio-features li {
-            font-size: 13px;
             line-height: 1.5;
             margin-bottom: 10px;
         }
 
     .btn-detalles {
-        min-height: 48px;
         padding: 13px 16px;
         border-radius: 12px;
-        font-size: 14px;
-        align-items: center;
     }
 
-    /* PLANES */
-
     .planes-grid {
-        display: grid;
         grid-template-columns: minmax(0, 1fr);
         gap: 25px;
         max-width: 500px;
-        margin: 0 auto;
     }
 
     .plan-card {
         padding: 28px 23px;
         border-radius: 20px;
-        min-width: 0;
     }
 
-    .plan-icon {
-        font-size: 35px;
-    }
+        .plan-card p {
+            min-height: 0;
+        }
 
-    .plan-card h3 {
-        font-size: 24px;
-    }
-
-    .plan-card p {
-        font-size: 14px;
-        line-height: 1.7;
-        min-height: 0;
-    }
-
-    .plan-card ul {
-        margin: 15px 0 25px;
-    }
-
-    .plan-card li {
-        font-size: 14px;
-        line-height: 1.6;
-        margin-bottom: 13px;
-    }
+        .plan-card ul {
+            margin: 15px 0 25px;
+        }
 
     .btn-plan {
         display: flex;
         align-items: center;
         justify-content: center;
-        min-height: 48px;
-        padding: 13px 16px;
         border-radius: 12px;
     }
 
-    /* PROCESO */
-
     .proceso-grid {
-        display: grid;
         grid-template-columns: minmax(0, 1fr);
         gap: 15px;
         max-width: 500px;
-        margin: 0 auto;
     }
 
     .proceso-card {
         padding: 25px;
         border-radius: 18px;
     }
-
-    .proceso-numero {
-        font-size: 32px;
-    }
-
-    .proceso-card h3 {
-        font-size: 18px;
-        margin: 12px 0 8px;
-    }
-
-    .proceso-card p {
-        font-size: 14px;
-        line-height: 1.7;
-    }
-
-    /* PREGUNTAS FRECUENTES */
 
     .faq-container {
         max-width: 500px;
@@ -1172,21 +938,12 @@
         .faq-container details {
             padding: 19px 17px;
             border-radius: 14px;
-            margin-bottom: 12px;
         }
 
         .faq-container summary {
             font-size: 14px;
             line-height: 1.5;
-            padding-right: 5px;
         }
-
-        .faq-container details p {
-            font-size: 13px;
-            line-height: 1.75;
-        }
-
-    /* COTIZACIÓN */
 
     .cotizacion-section {
         padding: 70px 20px;
@@ -1194,21 +951,17 @@
 
     .cotizacion-content h2 {
         font-size: clamp(27px, 7vw, 36px);
-        line-height: 1.25;
     }
 
     .cotizacion-content p {
         font-size: 15px;
-        line-height: 1.75;
     }
 
     .cotizacion-content .btn-primary-custom {
         display: flex;
         width: 100%;
         max-width: 380px;
-        min-height: 50px;
         margin: 0 auto;
-        border-radius: 12px;
     }
 
     .cotizacion-email {
@@ -1216,21 +969,17 @@
         overflow-wrap: anywhere;
     }
 
-    /* MODAL COMO PANTALLA MÓVIL */
-
     .modal-overlay {
         padding: 0;
         align-items: flex-end;
     }
 
     .modal-servicio {
-        width: 100%;
         max-width: 100%;
         max-height: 92dvh;
         padding: 28px 22px calc(25px + env(safe-area-inset-bottom));
         border-radius: 25px 25px 0 0;
         border-bottom: none;
-        overflow-y: auto;
         overscroll-behavior: contain;
         box-shadow: 0 -15px 45px rgba(0, 0, 0, .4);
     }
@@ -1242,12 +991,6 @@
 
     .modal-servicio h2 {
         font-size: 24px;
-        line-height: 1.3;
-        padding-right: 25px;
-    }
-
-    .modal-descripcion {
-        font-size: 14px;
     }
 
     .modal-info {
@@ -1258,43 +1001,23 @@
 
         .modal-info div {
             padding: 15px;
-            border-radius: 12px;
         }
-
-    .modal-servicio h3 {
-        font-size: 17px;
-    }
-
-    .modal-features li {
-        font-size: 14px;
-        line-height: 1.5;
-    }
 
     .modal-servicio > .btn-primary-custom {
         display: flex;
         width: 100%;
-        min-height: 50px;
-        text-align: center;
-        border-radius: 12px;
     }
 
     .modal-close {
-        min-width: 44px;
-        min-height: 44px;
-        right: 12px;
         top: 12px;
+        right: 12px;
     }
 }
-
-/* ==========================================
-   CELULARES MUY PEQUEÑOS
-   320px - 374px
-========================================== */
 
 @media (max-width: 374px) {
 
     .servicios-hero {
-        padding: 35px 15px 50px;
+        padding: 35px 15px 25px;
     }
 
         .servicios-hero h1 {
@@ -1331,332 +1054,6 @@
     }
 }
 
-/* ==========================================
-   DISPOSITIVOS TÁCTILES
-========================================== */
-
-@media (hover: none) and (pointer: coarse) {
-
-    .servicio-card:hover {
-        transform: none;
-        box-shadow: none;
-    }
-
-    .btn-detalles,
-    .btn-plan,
-    .btn-primary-custom,
-    .btn-secondary-custom {
-        min-height: 48px;
-    }
-
-    .servicios-back-btn {
-        min-height: 44px;
-    }
-}
-
-/* ==========================================
-   MOVIMIENTO REDUCIDO
-========================================== */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .servicios-page *,
-    .servicios-page *::before,
-    .servicios-page *::after {
-        transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important;
-    }
-}
-
-/* ==========================================
-   ARIZA DEVELOPER
-   UNIFICAR COLORES DE SERVICIOS
-   CON HOME, EXPERIENCIA Y PROYECTOS
-========================================== */
-
-/* FONDO PRINCIPAL */
-
-.servicios-page {
-    background: linear-gradient(135deg, #0f172a, #1e293b);
-    color: white;
-}
-
-/* HERO */
-
-.servicios-hero {
-    background: linear-gradient(135deg, #0f172a, #1e293b);
-}
-
-    .servicios-hero h1 {
-        color: white;
-    }
-
-        .servicios-hero h1 span {
-            background: linear-gradient(90deg, #38bdf8, #0ea5e9);
-            -webkit-background-clip: text;
-            background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-    .servicios-hero p {
-        color: #d1d5db;
-    }
-
-/* ETIQUETAS */
-
-.hero-badge,
-.section-label {
-    color: #38bdf8;
-}
-
-.hero-badge {
-    background: rgba(56, 189, 248, 0.10);
-    border-color: rgba(56, 189, 248, 0.35);
-}
-
-/* BOTONES PRINCIPALES */
-
-.btn-primary-custom {
-    background: #38bdf8;
-    color: #000;
-}
-
-    .btn-primary-custom:hover {
-        background: #0ea5e9;
-        color: #000;
-    }
-
-.btn-secondary-custom {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.20);
-    color: white;
-}
-
-    .btn-secondary-custom:hover {
-        border-color: #38bdf8;
-        color: #38bdf8;
-    }
-
-/* BOTÓN REGRESAR */
-
-.servicios-back-btn {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.20);
-    color: white;
-}
-
-    .servicios-back-btn:hover {
-        background: #38bdf8;
-        border-color: #38bdf8;
-        color: #000;
-    }
-
-/* FONDOS DE SECCIONES */
-
-.catalogo-section,
-.proceso-section,
-.cotizacion-section {
-    background: linear-gradient(135deg, #0f172a, #1e293b);
-}
-
-.planes-section,
-.faq-section,
-.beneficios-section {
-    background: transparent;
-}
-
-/* ENCABEZADOS */
-
-.section-header h2,
-.cotizacion-content h2 {
-    color: white;
-}
-
-.section-header p,
-.cotizacion-content p {
-    color: #d1d5db;
-}
-
-/* TARJETAS PRINCIPALES */
-
-.beneficio-card,
-.servicio-card,
-.plan-card,
-.proceso-card,
-.faq-container details {
-    background: rgba(255, 255, 255, 0.08);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    color: white;
-}
-
-    /* EFECTO DE TARJETAS */
-
-    .servicio-card:hover,
-    .plan-card:hover,
-    .beneficio-card:hover,
-    .proceso-card:hover {
-        border-color: #38bdf8;
-    }
-
-    /* TEXTOS DE TARJETAS */
-
-    .beneficio-card p,
-    .servicio-descripcion,
-    .plan-card p,
-    .proceso-card p,
-    .faq-container details p {
-        color: #d1d5db;
-    }
-
-    .servicio-card h3,
-    .beneficio-card h3,
-    .plan-card h3,
-    .proceso-card h3 {
-        color: white;
-    }
-
-/* PRECIOS */
-
-.servicio-precio strong {
-    color: #38bdf8;
-}
-
-.servicio-precio span,
-.servicio-precio small,
-.servicio-tiempo {
-    color: #cbd5e1;
-}
-
-/* CARACTERÍSTICAS */
-
-.servicio-features li,
-.plan-card li {
-    color: #e5e7eb;
-}
-
-/* BOTÓN VER DETALLES */
-
-.btn-detalles {
-    background: rgba(56, 189, 248, 0.10);
-    border: 1px solid rgba(56, 189, 248, 0.35);
-    color: #38bdf8;
-}
-
-    .btn-detalles:hover {
-        background: #38bdf8;
-        border-color: #38bdf8;
-        color: #000;
-    }
-
-/* PLAN DESTACADO */
-
-.plan-destacado {
-    border: 2px solid #38bdf8;
-    box-shadow: 0 0 35px rgba(56, 189, 248, 0.12);
-}
-
-.plan-badge {
-    background: #38bdf8;
-    color: #000;
-}
-
-/* BOTONES DE PLANES */
-
-.btn-plan {
-    background: rgba(56, 189, 248, 0.10);
-    border: 1px solid #38bdf8;
-    color: #38bdf8;
-}
-
-    .btn-plan:hover {
-        background: #38bdf8;
-        color: #000;
-    }
-
-/* PROCESO */
-
-.proceso-numero {
-    color: #38bdf8;
-}
-
-/* PREGUNTAS FRECUENTES */
-
-.faq-container summary {
-    color: white;
-}
-
-.faq-container details[open] {
-    border-color: #38bdf8;
-}
-
-/* MODAL DE SERVICIOS */
-
-.modal-overlay {
-    background: rgba(0, 0, 0, 0.85);
-}
-
-.modal-servicio {
-    background: #1e293b;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    color: white;
-}
-
-    .modal-servicio h2,
-    .modal-servicio h3 {
-        color: white;
-    }
-
-.modal-descripcion {
-    color: #d1d5db;
-}
-
-.modal-icon {
-    color: #38bdf8;
-}
-
-/* INFORMACIÓN DEL MODAL */
-
-.modal-info div {
-    background: #0f172a;
-    border: 1px solid rgba(255, 255, 255, 0.10);
-}
-
-.modal-info span {
-    color: #cbd5e1;
-}
-
-.modal-info strong {
-    color: #38bdf8;
-}
-
-/* FUNCIONALIDADES DEL MODAL */
-
-.modal-features li {
-    color: #e5e7eb;
-}
-
-/* BOTÓN CERRAR */
-
-.modal-close {
-    color: #cbd5e1;
-}
-
-    .modal-close:hover {
-        color: #38bdf8;
-    }
-
-/* NOTAS */
-
-.precios-nota,
-.cotizacion-email {
-    color: #94a3b8;
-}
-
-/* ==========================================
-   AJUSTES PARA DISPOSITIVOS TÁCTILES
-========================================== */
-
 @media (hover: none) and (pointer: coarse) {
 
     .servicio-card:hover,
@@ -1671,5 +1068,15 @@
     .btn-detalles,
     .btn-plan {
         min-height: 48px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .servicios-page *,
+    .servicios-page *::before,
+    .servicios-page *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }

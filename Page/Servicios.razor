@@ -11,7 +11,6 @@
         </a>
     </div>
 
-    <!-- HERO -->
     <section class="servicios-hero">
         <div class="hero-badge">
             DESARROLLO DE SOFTWARE A MEDIDA
@@ -27,19 +26,8 @@
             puntos de venta y aplicaciones móviles diseñadas
             para optimizar los procesos de tu negocio.
         </p>
-
-        <div class="hero-actions">
-            <a href="#catalogo" class="btn-primary-custom">
-                Explorar servicios
-            </a>
-
-            <a href="#cotizacion" class="btn-secondary-custom">
-                Solicitar cotización
-            </a>
-        </div>
     </section>
 
-    <!-- BENEFICIOS -->
     <section class="beneficios-section">
         <div class="beneficios-grid">
 
@@ -82,7 +70,6 @@
         </div>
     </section>
 
-    <!-- CATÁLOGO -->
     <section id="catalogo" class="catalogo-section">
 
         <div class="section-header">
@@ -144,7 +131,6 @@
 
     </section>
 
-    <!-- PLANES -->
     <section class="planes-section">
 
         <div class="section-header">
@@ -170,10 +156,6 @@
                     <li>✓ Capacitación básica</li>
                     <li>✓ Pruebas de funcionamiento</li>
                 </ul>
-
-                <a href="#cotizacion" class="btn-plan">
-                    Solicitar información
-                </a>
             </div>
 
             <div class="plan-card plan-destacado">
@@ -197,10 +179,6 @@
                     <li>✓ Funcionalidades personalizadas</li>
                     <li>✓ Capacitación de usuarios</li>
                 </ul>
-
-                <a href="#cotizacion" class="btn-plan">
-                    Solicitar información
-                </a>
             </div>
 
             <div class="plan-card">
@@ -219,10 +197,6 @@
                     <li>✓ Desarrollo personalizado</li>
                     <li>✓ Soporte según contrato</li>
                 </ul>
-
-                <a href="#cotizacion" class="btn-plan">
-                    Solicitar información
-                </a>
             </div>
 
         </div>
@@ -234,7 +208,6 @@
 
     </section>
 
-    <!-- PROCESO -->
     <section class="proceso-section">
 
         <div class="section-header">
@@ -284,7 +257,6 @@
 
     </section>
 
-    <!-- PREGUNTAS FRECUENTES -->
     <section class="faq-section">
 
         <div class="section-header">
@@ -351,7 +323,6 @@
 
     </section>
 
-    <!-- COTIZACIÓN -->
     <section id="cotizacion" class="cotizacion-section">
 
         <div class="cotizacion-content">
@@ -378,7 +349,6 @@
 
     </section>
 
-    <!-- MODAL -->
     @if (ServicioSeleccionado != null)
     {
         <div class="modal-overlay"
@@ -445,7 +415,6 @@
 @code {
 
     private Servicio? ServicioSeleccionado;
-
     private void MostrarDetalles(Servicio servicio)
     {
         ServicioSeleccionado = servicio;
