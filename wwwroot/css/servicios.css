@@ -1,0 +1,1369 @@
+﻿/* ==========================
+   CONFIGURACIÓN GENERAL
+========================== */
+
+.servicios-page {
+    background: #080f1f;
+    color: #f8fafc;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+    .servicios-page * {
+        box-sizing: border-box;
+    }
+
+    .servicios-page button,
+    .servicios-page a {
+        transition: all .25s ease;
+    }
+
+    .servicios-page a {
+        text-decoration: none;
+    }
+
+/* ==========================
+   HERO
+========================== */
+
+.servicios-hero {
+    text-align: center;
+    padding: 65px 20px 100px;
+    background: radial-gradient( circle at 50% 20%, rgba(37, 99, 235, .20), transparent 55% ), #080f1f;
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 9px 20px;
+    background: rgba(37, 99, 235, .12);
+    border: 1px solid rgba(59, 130, 246, .35);
+    border-radius: 30px;
+    color: #60a5fa;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.servicios-hero h1 {
+    font-size: clamp(36px, 5vw, 64px);
+    max-width: 900px;
+    margin: auto;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+    .servicios-hero h1 span {
+        display: block;
+        background: linear-gradient( 90deg, #38bdf8, #3b82f6, #818cf8 );
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+.servicios-hero p {
+    color: #94a3b8;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 28px auto 35px;
+    line-height: 1.8;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-primary-custom,
+.btn-secondary-custom {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.btn-primary-custom {
+    background: linear-gradient(135deg, #2563eb, #0284c7);
+    color: white;
+}
+
+    .btn-primary-custom:hover {
+        background: linear-gradient(135deg, #1d4ed8, #0369a1);
+        color: white;
+        transform: translateY(-3px);
+    }
+
+.btn-secondary-custom {
+    color: #e2e8f0;
+    border: 1px solid #334155;
+}
+
+    .btn-secondary-custom:hover {
+        border-color: #3b82f6;
+        color: #60a5fa;
+    }
+
+/* ==========================
+   BENEFICIOS
+========================== */
+
+.beneficios-section {
+    padding: 0 20px 90px;
+}
+
+.beneficios-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.beneficio-card {
+    background: #111c30;
+    border: 1px solid #233249;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+.beneficio-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.beneficio-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.beneficio-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #94a3b8;
+}
+
+/* ==========================
+   SECCIONES
+========================== */
+
+.catalogo-section,
+.planes-section,
+.proceso-section,
+.faq-section {
+    padding: 90px 20px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-label {
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-header h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.section-header p {
+    color: #94a3b8;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* ==========================
+   SERVICIOS
+========================== */
+
+.catalogo-section {
+    background: #0b1527;
+}
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.servicio-card {
+    background: #111e33;
+    border: 1px solid #26364e;
+    border-radius: 18px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    transition: .3s;
+}
+
+    .servicio-card:hover {
+        transform: translateY(-7px);
+        border-color: #3b82f6;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, .25);
+    }
+
+.servicio-icon {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.servicio-card h3 {
+    font-size: 19px;
+    font-weight: 700;
+    min-height: 48px;
+}
+
+.servicio-descripcion {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 72px;
+}
+
+.servicio-precio {
+    margin: 18px 0 8px;
+}
+
+    .servicio-precio span {
+        display: block;
+        color: #94a3b8;
+        font-size: 12px;
+    }
+
+    .servicio-precio strong {
+        color: #38bdf8;
+        font-size: 27px;
+        font-weight: 800;
+    }
+
+    .servicio-precio small {
+        color: #94a3b8;
+        font-size: 12px;
+    }
+
+.servicio-tiempo {
+    font-size: 13px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.servicio-features {
+    padding: 0;
+    margin: 0 0 25px;
+    list-style: none;
+    flex-grow: 1;
+}
+
+    .servicio-features li {
+        font-size: 13px;
+        color: #cbd5e1;
+        margin-bottom: 11px;
+    }
+
+.btn-detalles {
+    width: 100%;
+    padding: 12px 15px;
+    background: rgba(37, 99, 235, .12);
+    color: #60a5fa;
+    border: 1px solid #2563eb;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+}
+
+    .btn-detalles:hover {
+        background: #2563eb;
+        color: white;
+    }
+
+.precios-nota {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    color: #94a3b8;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* ==========================
+   PLANES
+========================== */
+
+.planes-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.plan-card {
+    background: #111e33;
+    border: 1px solid #26364e;
+    border-radius: 18px;
+    padding: 35px 28px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.plan-destacado {
+    border: 2px solid #3b82f6;
+    box-shadow: 0 0 35px rgba(37, 99, 235, .12);
+}
+
+.plan-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2563eb;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 8px 15px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.plan-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.plan-card h3 {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.plan-card p {
+    color: #94a3b8;
+    line-height: 1.7;
+    min-height: 75px;
+}
+
+.plan-card ul {
+    padding: 0;
+    list-style: none;
+    margin: 20px 0 30px;
+    flex-grow: 1;
+}
+
+.plan-card li {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.btn-plan {
+    display: block;
+    padding: 13px;
+    border: 1px solid #3b82f6;
+    border-radius: 9px;
+    text-align: center;
+    color: #60a5fa;
+    font-weight: 600;
+}
+
+    .btn-plan:hover {
+        background: #2563eb;
+        color: white;
+    }
+
+/* ==========================
+   PROCESO
+========================== */
+
+.proceso-section {
+    background: #0b1527;
+}
+
+.proceso-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.proceso-card {
+    background: #111e33;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #26364e;
+}
+
+.proceso-numero {
+    color: #3b82f6;
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.proceso-card h3 {
+    font-size: 18px;
+    margin: 20px 0 10px;
+}
+
+.proceso-card p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ==========================
+   FAQ
+========================== */
+
+.faq-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+    .faq-container details {
+        background: #111e33;
+        border: 1px solid #26364e;
+        border-radius: 12px;
+        margin-bottom: 15px;
+        padding: 20px 25px;
+    }
+
+    .faq-container summary {
+        cursor: pointer;
+        font-weight: 600;
+        color: #f1f5f9;
+    }
+
+    .faq-container details p {
+        color: #94a3b8;
+        margin-top: 18px;
+        line-height: 1.8;
+    }
+
+/* ==========================
+   COTIZACIÓN
+========================== */
+
+.cotizacion-section {
+    padding: 100px 20px;
+    text-align: center;
+    background: radial-gradient( circle, rgba(37, 99, 235, .20), transparent 65% ), #0b1527;
+}
+
+.cotizacion-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+    .cotizacion-content h2 {
+        font-size: clamp(30px, 4vw, 45px);
+        font-weight: 800;
+        margin: 20px 0;
+    }
+
+    .cotizacion-content p {
+        color: #94a3b8;
+        font-size: 17px;
+        line-height: 1.8;
+        margin-bottom: 30px;
+    }
+
+.cotizacion-email {
+    display: block;
+    margin-top: 20px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* ==========================
+   MODAL
+========================== */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.modal-servicio {
+    background: #111e33;
+    border: 1px solid #334155;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 650px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 35px;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    background: transparent;
+    color: #94a3b8;
+    border: none;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.modal-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.modal-servicio h2 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.modal-descripcion {
+    color: #94a3b8;
+    line-height: 1.7;
+}
+
+.modal-info {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+    .modal-info div {
+        flex: 1;
+        background: #0b1527;
+        padding: 17px;
+        border-radius: 10px;
+    }
+
+    .modal-info span {
+        display: block;
+        color: #94a3b8;
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+    .modal-info strong {
+        color: #38bdf8;
+        font-size: 17px;
+    }
+
+.modal-servicio h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.modal-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+    .modal-features li {
+        color: #cbd5e1;
+        margin-bottom: 13px;
+        font-size: 14px;
+    }
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 1100px) {
+
+    .servicios-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .beneficios-grid,
+    .proceso-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .servicios-hero {
+        padding: 75px 20px;
+    }
+
+        .servicios-hero p {
+            font-size: 16px;
+        }
+
+    .servicios-grid,
+    .planes-grid,
+    .beneficios-grid,
+    .proceso-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalogo-section,
+    .planes-section,
+    .proceso-section,
+    .faq-section {
+        padding: 65px 18px;
+    }
+
+    .servicio-card h3,
+    .servicio-descripcion {
+        min-height: auto;
+    }
+
+    .plan-card p {
+        min-height: auto;
+    }
+
+    .modal-servicio {
+        padding: 25px 20px;
+    }
+
+    .modal-info {
+        flex-direction: column;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+        .hero-actions a {
+            width: 100%;
+            max-width: 300px;
+        }
+}
+
+/* ==========================
+   BOTÓN VOLVER AL INICIO
+========================== */
+
+.servicios-back-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 30px 25px 0;
+}
+
+.servicios-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 20px;
+    background: rgba(37, 99, 235, 0.10);
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    border-radius: 10px;
+    color: #93c5fd;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+    .servicios-back-btn:hover {
+        background: #2563eb;
+        border-color: #2563eb;
+        color: white;
+        transform: translateX(-4px);
+    }
+
+    .servicios-back-btn span {
+        font-size: 20px;
+        line-height: 1;
+    }
+
+@media (max-width: 768px) {
+    .servicios-back-container {
+        padding: 20px 18px 0;
+    }
+
+    .servicios-back-btn {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+}
+
+/* ==========================================
+   RESPONSIVE PROFESIONAL - ARIZA DEVELOPER
+========================================== */
+
+/* CONFIGURACIÓN GENERAL */
+
+.servicios-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+}
+
+    .servicios-page *,
+    .servicios-page *::before,
+    .servicios-page *::after {
+        box-sizing: border-box;
+    }
+
+    .servicios-page img,
+    .servicios-page video {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .servicios-page h1,
+    .servicios-page h2,
+    .servicios-page h3,
+    .servicios-page p,
+    .servicios-page li {
+        overflow-wrap: break-word;
+    }
+
+    .servicios-page button,
+    .servicios-page a {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+        .servicios-page button:focus-visible,
+        .servicios-page a:focus-visible,
+        .servicios-page summary:focus-visible {
+            outline: 3px solid #38bdf8;
+            outline-offset: 3px;
+        }
+
+/* ==========================================
+   ESCRITORIO GRANDE
+========================================== */
+
+@media (min-width: 1440px) {
+
+    .servicios-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        max-width: 1400px;
+        gap: 25px;
+    }
+
+    .beneficios-grid,
+    .proceso-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .planes-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .servicios-hero {
+        padding: 85px 24px 105px;
+    }
+
+    .servicio-card {
+        padding: 28px;
+    }
+}
+
+/* ==========================================
+   LAPTOP
+   1024px - 1439px
+========================================== */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+
+    .servicios-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .beneficios-grid,
+    .proceso-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .planes-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .servicio-card {
+        padding: 22px;
+    }
+
+    .servicios-hero h1 {
+        font-size: clamp(40px, 4.5vw, 58px);
+    }
+}
+
+/* ==========================================
+   TABLET
+   768px - 1023px
+========================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .servicios-hero {
+        padding: 70px 30px 75px;
+    }
+
+        .servicios-hero h1 {
+            font-size: 43px;
+            max-width: 700px;
+        }
+
+        .servicios-hero p {
+            font-size: 17px;
+            max-width: 600px;
+        }
+
+    .servicios-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .beneficios-grid,
+    .proceso-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .planes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .plan-destacado {
+        grid-column: auto;
+    }
+
+    .catalogo-section,
+    .planes-section,
+    .proceso-section,
+    .faq-section {
+        padding: 75px 28px;
+    }
+
+    .servicio-card {
+        padding: 25px;
+    }
+
+        .servicio-card h3,
+        .servicio-descripcion {
+            min-height: 0;
+        }
+
+    .modal-servicio {
+        max-width: 600px;
+    }
+}
+
+/* ==========================================
+   CELULARES
+   HASTA 767px
+========================================== */
+
+@media (max-width: 767px) {
+
+    /* CONTENEDOR PRINCIPAL */
+
+    .servicios-page {
+        font-size: 14px;
+    }
+
+    /* BOTÓN REGRESAR */
+
+    .servicios-back-container {
+        padding: 18px 16px 0;
+    }
+
+    .servicios-back-btn {
+        min-height: 44px;
+        padding: 10px 15px;
+        border-radius: 12px;
+        font-size: 13px;
+    }
+
+    /* HERO TIPO APP */
+
+    .servicios-hero {
+        padding: 45px 20px 60px;
+        text-align: center;
+    }
+
+    .hero-badge {
+        max-width: 100%;
+        padding: 9px 13px;
+        font-size: 10px;
+        letter-spacing: 1.2px;
+        line-height: 1.5;
+    }
+
+    .servicios-hero h1 {
+        font-size: clamp(29px, 7.5vw, 40px);
+        line-height: 1.2;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+        .servicios-hero h1 span {
+            display: block;
+            margin-top: 8px;
+        }
+
+    .servicios-hero p {
+        font-size: 15px;
+        line-height: 1.75;
+        margin: 22px auto 28px;
+        max-width: 440px;
+    }
+
+    /* BOTONES PRINCIPALES */
+
+    .hero-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+        .hero-actions a {
+            width: 100%;
+            max-width: none;
+            min-height: 48px;
+            padding: 14px 18px;
+            border-radius: 12px;
+            font-size: 14px;
+        }
+
+    /* BENEFICIOS */
+
+    .beneficios-section {
+        padding: 0 16px 55px;
+    }
+
+    .beneficios-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .beneficio-card {
+        padding: 17px 14px;
+        border-radius: 15px;
+        min-width: 0;
+    }
+
+    .beneficio-icon {
+        font-size: 27px;
+        margin-bottom: 12px;
+    }
+
+    .beneficio-card h3 {
+        font-size: 14px;
+        line-height: 1.4;
+        margin-bottom: 9px;
+    }
+
+    .beneficio-card p {
+        font-size: 12px;
+        line-height: 1.6;
+        margin: 0;
+    }
+
+    /* SECCIONES */
+
+    .catalogo-section,
+    .planes-section,
+    .proceso-section,
+    .faq-section {
+        padding: 60px 16px;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .section-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .section-header h2 {
+        font-size: clamp(25px, 6vw, 32px);
+        line-height: 1.25;
+        margin: 12px 0;
+    }
+
+    .section-header p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* CATÁLOGO DE SERVICIOS */
+
+    .servicios-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 17px;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .servicio-card {
+        padding: 23px;
+        border-radius: 20px;
+        min-width: 0;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, .12);
+    }
+
+        .servicio-card:hover {
+            transform: none;
+        }
+
+    .servicio-icon {
+        font-size: 36px;
+        margin-bottom: 15px;
+    }
+
+    .servicio-card h3 {
+        font-size: 20px;
+        min-height: 0;
+        line-height: 1.35;
+        margin-bottom: 12px;
+    }
+
+    .servicio-descripcion {
+        font-size: 14px;
+        line-height: 1.7;
+        min-height: 0;
+        margin-bottom: 12px;
+    }
+
+    .servicio-precio {
+        margin: 12px 0 7px;
+    }
+
+        .servicio-precio strong {
+            font-size: 29px;
+        }
+
+    .servicio-tiempo {
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+
+    .servicio-features {
+        margin-bottom: 20px;
+    }
+
+        .servicio-features li {
+            font-size: 13px;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+
+    .btn-detalles {
+        min-height: 48px;
+        padding: 13px 16px;
+        border-radius: 12px;
+        font-size: 14px;
+        align-items: center;
+    }
+
+    /* PLANES */
+
+    .planes-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .plan-card {
+        padding: 28px 23px;
+        border-radius: 20px;
+        min-width: 0;
+    }
+
+    .plan-icon {
+        font-size: 35px;
+    }
+
+    .plan-card h3 {
+        font-size: 24px;
+    }
+
+    .plan-card p {
+        font-size: 14px;
+        line-height: 1.7;
+        min-height: 0;
+    }
+
+    .plan-card ul {
+        margin: 15px 0 25px;
+    }
+
+    .plan-card li {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 13px;
+    }
+
+    .btn-plan {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 13px 16px;
+        border-radius: 12px;
+    }
+
+    /* PROCESO */
+
+    .proceso-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .proceso-card {
+        padding: 25px;
+        border-radius: 18px;
+    }
+
+    .proceso-numero {
+        font-size: 32px;
+    }
+
+    .proceso-card h3 {
+        font-size: 18px;
+        margin: 12px 0 8px;
+    }
+
+    .proceso-card p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* PREGUNTAS FRECUENTES */
+
+    .faq-container {
+        max-width: 500px;
+    }
+
+        .faq-container details {
+            padding: 19px 17px;
+            border-radius: 14px;
+            margin-bottom: 12px;
+        }
+
+        .faq-container summary {
+            font-size: 14px;
+            line-height: 1.5;
+            padding-right: 5px;
+        }
+
+        .faq-container details p {
+            font-size: 13px;
+            line-height: 1.75;
+        }
+
+    /* COTIZACIÓN */
+
+    .cotizacion-section {
+        padding: 70px 20px;
+    }
+
+    .cotizacion-content h2 {
+        font-size: clamp(27px, 7vw, 36px);
+        line-height: 1.25;
+    }
+
+    .cotizacion-content p {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .cotizacion-content .btn-primary-custom {
+        display: flex;
+        width: 100%;
+        max-width: 380px;
+        min-height: 50px;
+        margin: 0 auto;
+        border-radius: 12px;
+    }
+
+    .cotizacion-email {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    /* MODAL COMO PANTALLA MÓVIL */
+
+    .modal-overlay {
+        padding: 0;
+        align-items: flex-end;
+    }
+
+    .modal-servicio {
+        width: 100%;
+        max-width: 100%;
+        max-height: 92dvh;
+        padding: 28px 22px calc(25px + env(safe-area-inset-bottom));
+        border-radius: 25px 25px 0 0;
+        border-bottom: none;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        box-shadow: 0 -15px 45px rgba(0, 0, 0, .4);
+    }
+
+    .modal-icon {
+        font-size: 38px;
+        margin-bottom: 12px;
+    }
+
+    .modal-servicio h2 {
+        font-size: 24px;
+        line-height: 1.3;
+        padding-right: 25px;
+    }
+
+    .modal-descripcion {
+        font-size: 14px;
+    }
+
+    .modal-info {
+        flex-direction: column;
+        gap: 10px;
+        margin: 20px 0;
+    }
+
+        .modal-info div {
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+    .modal-servicio h3 {
+        font-size: 17px;
+    }
+
+    .modal-features li {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .modal-servicio > .btn-primary-custom {
+        display: flex;
+        width: 100%;
+        min-height: 50px;
+        text-align: center;
+        border-radius: 12px;
+    }
+
+    .modal-close {
+        min-width: 44px;
+        min-height: 44px;
+        right: 12px;
+        top: 12px;
+    }
+}
+
+/* ==========================================
+   CELULARES MUY PEQUEÑOS
+   320px - 374px
+========================================== */
+
+@media (max-width: 374px) {
+
+    .servicios-hero {
+        padding: 35px 15px 50px;
+    }
+
+        .servicios-hero h1 {
+            font-size: 28px;
+        }
+
+    .beneficios-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .beneficio-card {
+        padding: 20px;
+    }
+
+    .catalogo-section,
+    .planes-section,
+    .proceso-section,
+    .faq-section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .servicio-card {
+        padding: 19px;
+    }
+
+    .servicio-precio strong {
+        font-size: 26px;
+    }
+
+    .modal-servicio {
+        padding-left: 17px;
+        padding-right: 17px;
+    }
+}
+
+/* ==========================================
+   DISPOSITIVOS TÁCTILES
+========================================== */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .servicio-card:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .btn-detalles,
+    .btn-plan,
+    .btn-primary-custom,
+    .btn-secondary-custom {
+        min-height: 48px;
+    }
+
+    .servicios-back-btn {
+        min-height: 44px;
+    }
+}
+
+/* ==========================================
+   MOVIMIENTO REDUCIDO
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .servicios-page *,
+    .servicios-page *::before,
+    .servicios-page *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

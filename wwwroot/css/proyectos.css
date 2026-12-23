@@ -894,3 +894,972 @@
         font-size: .95rem;
     }
 }
+
+/* ==========================================
+   ARIZA DEVELOPER
+   PROYECTOS RESPONSIVE PROFESIONAL
+========================================== */
+
+/* ==========================================
+   CONFIGURACIÓN GENERAL
+========================================== */
+
+.projects-page,
+.projects-page *,
+.projects-page *::before,
+.projects-page *::after {
+    box-sizing: border-box;
+}
+
+.projects-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+}
+
+.projects-container,
+.project-main-card,
+.project-title-section,
+.project-title-section > div,
+.project-section,
+.project-section-heading,
+.project-section-heading > div,
+.project-components,
+.project-component-card,
+.project-features-grid,
+.project-feature,
+.project-gallery,
+.project-gallery-card,
+.mobile-project-layout,
+.mobile-description,
+.mobile-image-container,
+.mobile-app-gallery,
+.mobile-gallery-card,
+.mobile-gallery-images,
+.project-highlight,
+.project-highlight > div {
+    min-width: 0;
+}
+
+.projects-page img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.projects-page h1,
+.projects-page h2,
+.projects-page h3,
+.projects-page h4,
+.projects-page p {
+    overflow-wrap: break-word;
+}
+
+.projects-page a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+    .projects-page a:focus-visible {
+        outline: 3px solid #38bdf8;
+        outline-offset: 3px;
+    }
+
+/* ==========================================
+   ESCRITORIO GRANDE
+   1440px EN ADELANTE
+========================================== */
+
+@media (min-width: 1440px) {
+
+    .projects-page {
+        padding: 85px 35px 120px;
+    }
+
+    .projects-container {
+        max-width: 1400px;
+    }
+
+    .projects-header h1 {
+        font-size: 3.6rem;
+    }
+
+    .projects-header p {
+        font-size: 1.15rem;
+    }
+
+    .project-main-card {
+        padding: 45px;
+    }
+
+    .project-components {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .project-features-grid,
+    .project-gallery,
+    .mobile-app-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .mobile-project-layout {
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+        gap: 50px;
+    }
+
+    .project-gallery-image {
+        height: 300px;
+    }
+
+    .mobile-app-preview {
+        width: 300px;
+    }
+}
+
+/* ==========================================
+   LAPTOP
+   1024px - 1439px
+========================================== */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+
+    .projects-page {
+        padding: 65px 25px 100px;
+    }
+
+    .projects-container {
+        max-width: 1200px;
+    }
+
+    .projects-navigation {
+        margin-bottom: 40px;
+    }
+
+    .projects-header {
+        margin-bottom: 55px;
+    }
+
+        .projects-header h1 {
+            font-size: clamp(38px, 4vw, 52px);
+        }
+
+        .projects-header p {
+            font-size: 17px;
+        }
+
+    .project-main-card {
+        padding: 35px;
+    }
+
+    .project-title-section h2 {
+        font-size: 38px;
+    }
+
+    .project-title-section h3 {
+        font-size: 20px;
+        line-height: 1.5;
+    }
+
+    .project-components {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .project-component-card {
+        padding: 23px;
+    }
+
+    .project-features-grid,
+    .project-gallery,
+    .mobile-app-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .project-feature {
+        padding: 23px;
+    }
+
+    .project-gallery-image {
+        height: 250px;
+    }
+
+    .mobile-project-layout {
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        gap: 30px;
+    }
+
+    .mobile-app-preview {
+        width: 280px;
+    }
+
+    .mobile-gallery-card {
+        padding: 20px;
+    }
+
+    .mobile-gallery-images img {
+        max-height: 500px;
+    }
+}
+
+/* ==========================================
+   TABLET
+   768px - 1023px
+========================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .projects-page {
+        padding: 55px 28px 90px;
+    }
+
+    .projects-container {
+        max-width: 850px;
+    }
+
+    .projects-navigation {
+        margin-bottom: 40px;
+    }
+
+    .projects-header {
+        margin-bottom: 50px;
+    }
+
+        .projects-header h1 {
+            font-size: 43px;
+            line-height: 1.2;
+        }
+
+        .projects-header p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+    .project-main-card {
+        padding: 30px;
+    }
+
+    .project-title-section {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+        .project-title-section h2 {
+            font-size: 36px;
+        }
+
+        .project-title-section h3 {
+            font-size: 20px;
+        }
+
+    .project-status {
+        align-self: flex-start;
+    }
+
+    .project-components {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .project-component-card {
+        padding: 24px;
+    }
+
+    .project-features-grid,
+    .project-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .project-feature {
+        padding: 22px;
+    }
+
+    .project-gallery-image {
+        height: 220px;
+    }
+
+    .mobile-project-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 35px;
+    }
+
+    .mobile-image-container {
+        margin-top: 10px;
+    }
+
+    .mobile-app-preview {
+        width: 280px;
+    }
+
+    .mobile-app-gallery {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .mobile-gallery-card {
+        padding: 25px;
+    }
+
+    .mobile-gallery-images img {
+        max-height: 550px;
+    }
+
+    .project-section {
+        margin-top: 55px;
+    }
+}
+
+/* ==========================================
+   CELULARES
+   HASTA 767px
+========================================== */
+
+@media (max-width: 767px) {
+
+    /* CONTENEDOR PRINCIPAL */
+
+    .projects-page {
+        min-height: 100dvh;
+        padding: 22px 16px 70px;
+    }
+
+    .projects-container {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    /* BOTÓN REGRESAR */
+
+    .projects-navigation {
+        margin-bottom: 40px;
+    }
+
+    .projects-back {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 11px 16px;
+        border-radius: 12px;
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+        .projects-back:hover {
+            transform: none;
+        }
+
+        .projects-back:active {
+            background: #38bdf8;
+            color: #000;
+            transform: scale(.98);
+        }
+
+    /* ENCABEZADO */
+
+    .projects-header {
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+    .projects-badge {
+        max-width: 100%;
+        padding: 9px 15px;
+        font-size: 10px;
+        letter-spacing: 1px;
+        line-height: 1.5;
+    }
+
+    .projects-header h1 {
+        font-size: clamp(29px, 7vw, 38px);
+        line-height: 1.2;
+        font-weight: 800;
+        margin: 22px 0 18px;
+    }
+
+    .projects-header p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: #cbd5e1;
+    }
+
+    /* TARJETA PRINCIPAL */
+
+    .project-main-card {
+        width: 100%;
+        padding: 23px 18px;
+        border-radius: 20px;
+    }
+
+    /* TÍTULO DEL PROYECTO */
+
+    .project-title-section {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .project-category {
+        display: inline-block;
+        font-size: 10px;
+        letter-spacing: .7px;
+        line-height: 1.5;
+    }
+
+    .project-title-section h2 {
+        font-size: 30px;
+        line-height: 1.2;
+        margin: 12px 0;
+    }
+
+    .project-title-section h3 {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .project-status {
+        display: inline-flex;
+        align-items: center;
+        align-self: flex-start;
+        max-width: 100%;
+        padding: 9px 13px;
+        border-radius: 25px;
+        font-size: 12px;
+        line-height: 1.4;
+        white-space: normal;
+    }
+
+    /* DESCRIPCIÓN */
+
+    .project-description {
+        margin-bottom: 35px;
+    }
+
+        .project-description h3,
+        .project-section > h3 {
+            font-size: 21px;
+            line-height: 1.4;
+            margin-bottom: 20px;
+        }
+
+        .project-description p {
+            font-size: 14px;
+            line-height: 1.85;
+            margin-bottom: 17px;
+            color: #cbd5e1;
+        }
+
+    /* DASHBOARD PRINCIPAL */
+
+    .project-dashboard-section {
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+
+        .project-dashboard-section h3 {
+            font-size: 20px;
+            line-height: 1.4;
+            margin-bottom: 18px;
+        }
+
+    .project-dashboard-image {
+        width: 100%;
+        border-radius: 13px;
+    }
+
+        .project-dashboard-image img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .project-dashboard-image:hover img {
+            transform: none;
+        }
+
+    /* SECCIONES */
+
+    .project-section {
+        margin-top: 45px;
+    }
+
+    .project-section-description {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 25px;
+    }
+
+    /* COMPONENTES */
+
+    .project-components {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .project-component-card {
+        padding: 23px 20px;
+        border-radius: 17px;
+    }
+
+        .project-component-card:hover {
+            transform: none;
+        }
+
+    .component-icon {
+        font-size: 32px;
+        margin-bottom: 15px;
+    }
+
+    .project-component-card h4 {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .project-component-card p {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    /* ENCABEZADOS NUMERADOS */
+
+    .project-section-heading {
+        display: flex;
+        align-items: flex-start;
+        gap: 13px;
+        margin-bottom: 25px;
+    }
+
+    .section-number {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        border-radius: 12px;
+        font-size: 17px;
+    }
+
+    .project-section-heading h3 {
+        font-size: 19px;
+        line-height: 1.35;
+        margin-bottom: 8px;
+    }
+
+    .project-section-heading p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    /* FUNCIONALIDADES */
+
+    .project-features-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .project-feature {
+        padding: 22px 19px;
+        border-radius: 16px;
+    }
+
+        .project-feature:hover {
+            transform: none;
+        }
+
+        .project-feature h4 {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .project-feature p {
+            font-size: 13px;
+            line-height: 1.75;
+            margin: 0;
+        }
+
+    /* GALERÍA WEB */
+
+    .project-gallery {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 17px;
+    }
+
+    .project-gallery-card {
+        border-radius: 17px;
+    }
+
+        .project-gallery-card:hover {
+            transform: none;
+        }
+
+    .project-gallery-image {
+        width: 100%;
+        height: auto;
+        min-height: 150px;
+        aspect-ratio: 16 / 10;
+        padding: 8px;
+        border-radius: 0;
+    }
+
+        .project-gallery-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+    .project-gallery-card:hover .project-gallery-image img {
+        transform: none;
+    }
+
+    .project-gallery-info {
+        padding: 19px;
+    }
+
+        .project-gallery-info h4 {
+            font-size: 17px;
+            line-height: 1.4;
+            margin-bottom: 9px;
+        }
+
+        .project-gallery-info p {
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+    /* APLICACIÓN MÓVIL */
+
+    .mobile-project-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+    .mobile-description > p {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 25px;
+    }
+
+    .mobile-feature {
+        margin-bottom: 22px;
+        padding-left: 15px;
+        border-left-width: 3px;
+    }
+
+        .mobile-feature h4 {
+            font-size: 16px;
+            line-height: 1.4;
+        }
+
+        .mobile-feature p {
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+    /* CAPTURA PRINCIPAL MÓVIL */
+
+    .mobile-image-container {
+        width: 100%;
+        margin-top: 5px;
+    }
+
+    .mobile-app-preview {
+        width: min(260px, 100%);
+        max-width: 100%;
+        border-width: 6px;
+        border-radius: 28px;
+    }
+
+        .mobile-app-preview img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .mobile-app-preview:hover {
+            transform: none;
+        }
+
+    .mobile-image-info {
+        margin-top: 20px;
+    }
+
+        .mobile-image-info h4 {
+            font-size: 17px;
+            line-height: 1.4;
+        }
+
+        .mobile-image-info p {
+            font-size: 13px;
+        }
+
+    /* GALERÍA MÓVIL */
+
+    .mobile-app-gallery {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .mobile-gallery-card {
+        width: 100%;
+        min-width: 0;
+        padding: 18px 14px;
+        border-radius: 18px;
+    }
+
+        .mobile-gallery-card:hover {
+            transform: none;
+        }
+
+    .mobile-gallery-images {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+        .mobile-gallery-images img {
+            display: block;
+            width: auto;
+            max-width: 100%;
+            height: auto;
+            max-height: 480px;
+            object-fit: contain;
+            border-radius: 12px;
+            border-width: 2px;
+        }
+
+            .mobile-gallery-images img:hover {
+                transform: none;
+            }
+
+    /* DOS CAPTURAS DE VENTAS */
+
+    .mobile-gallery-double {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: 8px;
+    }
+
+        .mobile-gallery-double img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            max-height: 480px;
+            object-fit: contain;
+        }
+
+    /* INFORMACIÓN DE GALERÍA */
+
+    .mobile-gallery-info {
+        margin-top: 20px;
+    }
+
+        .mobile-gallery-info h4 {
+            font-size: 17px;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+
+        .mobile-gallery-info p {
+            font-size: 13px;
+            line-height: 1.75;
+        }
+
+    /* TECNOLOGÍAS */
+
+    .project-technologies {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+    }
+
+        .project-technologies span {
+            display: inline-flex;
+            align-items: center;
+            max-width: 100%;
+            padding: 9px 13px;
+            border-radius: 22px;
+            font-size: 12px;
+            line-height: 1.4;
+            overflow-wrap: anywhere;
+        }
+
+            .project-technologies span:hover {
+                transform: none;
+            }
+
+    /* VALOR DEL PROYECTO */
+
+    .project-highlight {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 23px 19px;
+        border-radius: 18px;
+    }
+
+    .highlight-icon {
+        font-size: 35px;
+        line-height: 1;
+    }
+
+    .project-highlight h3 {
+        font-size: 20px;
+        line-height: 1.4;
+        margin-bottom: 12px;
+    }
+
+    .project-highlight p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
+
+/* ==========================================
+   CELULARES PEQUEÑOS
+   320px - 374px
+========================================== */
+
+@media (max-width: 374px) {
+
+    .projects-page {
+        padding: 18px 10px 55px;
+    }
+
+    .projects-navigation {
+        margin-bottom: 30px;
+    }
+
+    .projects-header h1 {
+        font-size: 27px;
+    }
+
+    .projects-header p {
+        font-size: 13px;
+    }
+
+    .projects-badge {
+        font-size: 9px;
+        padding: 9px 12px;
+    }
+
+    .project-main-card {
+        padding: 19px 13px;
+    }
+
+    .project-title-section h2 {
+        font-size: 27px;
+    }
+
+    .project-title-section h3 {
+        font-size: 15px;
+    }
+
+    .project-description h3,
+    .project-section > h3 {
+        font-size: 19px;
+    }
+
+    .project-description p {
+        font-size: 13px;
+    }
+
+    .project-section {
+        margin-top: 38px;
+    }
+
+    .project-component-card,
+    .project-feature {
+        padding: 18px 15px;
+    }
+
+    .project-section-heading {
+        gap: 10px;
+    }
+
+    .section-number {
+        width: 39px;
+        height: 39px;
+        min-width: 39px;
+        font-size: 15px;
+    }
+
+    .project-section-heading h3 {
+        font-size: 17px;
+    }
+
+    .project-gallery-info {
+        padding: 15px;
+    }
+
+    .mobile-app-preview {
+        width: min(230px, 100%);
+    }
+
+    .mobile-gallery-card {
+        padding: 14px 10px;
+    }
+
+    .mobile-gallery-double {
+        gap: 5px;
+    }
+
+    .mobile-gallery-info h4 {
+        font-size: 16px;
+    }
+
+    .mobile-gallery-info p {
+        font-size: 12px;
+    }
+
+    .project-highlight {
+        padding: 19px 15px;
+    }
+}
+
+/* ==========================================
+   DISPOSITIVOS TÁCTILES
+========================================== */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .project-component-card:hover,
+    .project-feature:hover,
+    .project-gallery-card:hover,
+    .mobile-app-preview:hover,
+    .mobile-gallery-card:hover,
+    .project-technologies span:hover,
+    .projects-back:hover {
+        transform: none;
+    }
+
+    .projects-back {
+        touch-action: manipulation;
+    }
+}
+
+/* ==========================================
+   MOVIMIENTO REDUCIDO
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .projects-page *,
+    .projects-page *::before,
+    .projects-page *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

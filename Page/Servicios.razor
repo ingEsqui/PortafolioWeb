@@ -1,0 +1,636 @@
+﻿@page "/servicios"
+
+<PageTitle>Servicios | Ariza Developer</PageTitle>
+
+<div class="servicios-page">
+
+    <div class="servicios-back-container">
+        <a href="./" class="servicios-back-btn">
+            <span>←</span>
+            Volver al inicio
+        </a>
+    </div>
+
+    <!-- HERO -->
+    <section class="servicios-hero">
+        <div class="hero-badge">
+            DESARROLLO DE SOFTWARE A MEDIDA
+        </div>
+
+        <h1>
+            Transformo tus ideas en
+            <span>soluciones digitales</span>
+        </h1>
+
+        <p>
+            Desarrollo páginas web, sistemas administrativos,
+            puntos de venta y aplicaciones móviles diseñadas
+            para optimizar los procesos de tu negocio.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#catalogo" class="btn-primary-custom">
+                Explorar servicios
+            </a>
+
+            <a href="#cotizacion" class="btn-secondary-custom">
+                Solicitar cotización
+            </a>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="beneficios-section">
+        <div class="beneficios-grid">
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">⚙️</div>
+                <h3>Software personalizado</h3>
+                <p>
+                    Soluciones adaptadas a las necesidades
+                    y procesos de cada negocio.
+                </p>
+            </div>
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">📱</div>
+                <h3>Diseño adaptable</h3>
+                <p>
+                    Interfaces modernas para computadoras,
+                    tabletas y dispositivos móviles.
+                </p>
+            </div>
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">🔒</div>
+                <h3>Seguridad y control</h3>
+                <p>
+                    Administración de usuarios, permisos
+                    y protección de información.
+                </p>
+            </div>
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">🚀</div>
+                <h3>Soluciones escalables</h3>
+                <p>
+                    Sistemas preparados para incorporar
+                    nuevas funcionalidades.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section id="catalogo" class="catalogo-section">
+
+        <div class="section-header">
+            <span class="section-label">MIS SERVICIOS</span>
+
+            <h2>Soluciones para tu negocio</h2>
+
+            <p>
+                Desde una página web profesional hasta
+                sistemas completos para administrar tu empresa.
+            </p>
+        </div>
+
+        <div class="servicios-grid">
+
+            @foreach (var servicio in ListaServicios)
+            {
+                <div class="servicio-card">
+
+                    <div class="servicio-icon">
+                        @servicio.Icono
+                    </div>
+
+                    <h3>@servicio.Nombre</h3>
+
+                    <p class="servicio-descripcion">
+                        @servicio.Descripcion
+                    </p>
+
+                    <div class="servicio-precio">
+                        <span>Desde</span>
+                        <strong>
+                            @servicio.Precio.ToString("C0",
+                                new System.Globalization.CultureInfo("es-MX"))
+                        </strong>
+                        <small>MXN</small>
+                    </div>
+
+                    <div class="servicio-tiempo">
+                        ⏱️ @servicio.Tiempo
+                    </div>
+
+                    <button class="btn-detalles"
+                            @onclick="() => MostrarDetalles(servicio)">
+                        Ver detalles
+                        <span>→</span>
+                    </button>
+
+                </div>
+            }
+
+        </div>
+
+        <p class="precios-nota">
+            * Los precios y tiempos son estimaciones iniciales.
+            El costo definitivo depende de las funcionalidades,
+            integraciones y alcance de cada proyecto.
+        </p>
+
+    </section>
+
+    <!-- PLANES -->
+    <section class="planes-section">
+
+        <div class="section-header">
+            <span class="section-label">MODALIDADES</span>
+            <h2>Un desarrollo a tu medida</h2>
+            <p>
+                Selecciona la modalidad que mejor se adapte
+                a las necesidades de tu negocio.
+            </p>
+        </div>
+
+        <div class="planes-grid">
+
+            <div class="plan-card">
+                <div class="plan-icon">🥉</div>
+                <h3>Básico</h3>
+                <p>Ideal para emprendedores y pequeños negocios.</p>
+
+                <ul>
+                    <li>✓ Funcionalidades esenciales</li>
+                    <li>✓ Diseño profesional</li>
+                    <li>✓ Configuración inicial</li>
+                    <li>✓ Capacitación básica</li>
+                    <li>✓ Pruebas de funcionamiento</li>
+                </ul>
+
+                <a href="#cotizacion" class="btn-plan">
+                    Solicitar información
+                </a>
+            </div>
+
+            <div class="plan-card plan-destacado">
+
+                <div class="plan-badge">
+                    MÁS SOLICITADO
+                </div>
+
+                <div class="plan-icon">🥈</div>
+                <h3>Profesional</h3>
+                <p>
+                    Para negocios que necesitan mayor
+                    control y automatización.
+                </p>
+
+                <ul>
+                    <li>✓ Todo lo del plan Básico</li>
+                    <li>✓ Reportes y estadísticas</li>
+                    <li>✓ Administración de usuarios</li>
+                    <li>✓ Base de datos</li>
+                    <li>✓ Funcionalidades personalizadas</li>
+                    <li>✓ Capacitación de usuarios</li>
+                </ul>
+
+                <a href="#cotizacion" class="btn-plan">
+                    Solicitar información
+                </a>
+            </div>
+
+            <div class="plan-card">
+                <div class="plan-icon">🥇</div>
+                <h3>Empresarial</h3>
+                <p>
+                    Soluciones completas para empresas
+                    con procesos más complejos.
+                </p>
+
+                <ul>
+                    <li>✓ Todo lo del plan Profesional</li>
+                    <li>✓ Integraciones con otros sistemas</li>
+                    <li>✓ Múltiples sucursales</li>
+                    <li>✓ Funcionalidades avanzadas</li>
+                    <li>✓ Desarrollo personalizado</li>
+                    <li>✓ Soporte según contrato</li>
+                </ul>
+
+                <a href="#cotizacion" class="btn-plan">
+                    Solicitar información
+                </a>
+            </div>
+
+        </div>
+
+        <p class="precios-nota">
+            Las modalidades describen niveles de alcance.
+            Su precio se determina según el tipo de sistema.
+        </p>
+
+    </section>
+
+    <!-- PROCESO -->
+    <section class="proceso-section">
+
+        <div class="section-header">
+            <span class="section-label">METODOLOGÍA</span>
+            <h2>¿Cómo trabajaremos juntos?</h2>
+        </div>
+
+        <div class="proceso-grid">
+
+            <div class="proceso-card">
+                <span class="proceso-numero">01</span>
+                <h3>Cuéntame tu idea</h3>
+                <p>
+                    Analizamos las necesidades de tu negocio
+                    y los objetivos del proyecto.
+                </p>
+            </div>
+
+            <div class="proceso-card">
+                <span class="proceso-numero">02</span>
+                <h3>Propuesta</h3>
+                <p>
+                    Definimos funcionalidades, presupuesto
+                    y tiempo estimado de desarrollo.
+                </p>
+            </div>
+
+            <div class="proceso-card">
+                <span class="proceso-numero">03</span>
+                <h3>Desarrollo</h3>
+                <p>
+                    Construyo tu solución y realizamos
+                    revisiones de los avances.
+                </p>
+            </div>
+
+            <div class="proceso-card">
+                <span class="proceso-numero">04</span>
+                <h3>Entrega</h3>
+                <p>
+                    Realizamos pruebas, configuración
+                    y capacitación según lo acordado.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <section class="faq-section">
+
+        <div class="section-header">
+            <span class="section-label">PREGUNTAS FRECUENTES</span>
+            <h2>Resuelve tus dudas</h2>
+        </div>
+
+        <div class="faq-container">
+
+            <details>
+                <summary>¿Los precios son definitivos?</summary>
+                <p>
+                    No. Los precios publicados son estimaciones
+                    iniciales. Cada proyecto se cotiza de acuerdo
+                    con sus funcionalidades y complejidad.
+                </p>
+            </details>
+
+            <details>
+                <summary>¿Puedo solicitar funcionalidades adicionales?</summary>
+                <p>
+                    Sí. Los sistemas pueden personalizarse
+                    según las necesidades específicas de tu negocio.
+                </p>
+            </details>
+
+            <details>
+                <summary>¿Cuánto tiempo tarda un desarrollo?</summary>
+                <p>
+                    Depende del alcance del proyecto.
+                    Antes de comenzar se establece un calendario
+                    estimado de entregas.
+                </p>
+            </details>
+
+            <details>
+                <summary>¿El sistema puede conectarse a una base de datos?</summary>
+                <p>
+                    Sí. Puedo desarrollar soluciones con bases
+                    de datos como SQL Server, incluyendo
+                    administración, consultas y reportes.
+                </p>
+            </details>
+
+            <details>
+                <summary>¿Ofreces mantenimiento y soporte?</summary>
+                <p>
+                    Sí. Podemos acordar servicios de mantenimiento,
+                    corrección de errores y mejoras posteriores
+                    a la entrega.
+                </p>
+            </details>
+
+            <details>
+                <summary>¿El hosting y el dominio están incluidos?</summary>
+                <p>
+                    No necesariamente. Estos servicios se definen
+                    durante la cotización, dependiendo de la
+                    infraestructura que necesite el proyecto.
+                </p>
+            </details>
+
+        </div>
+
+    </section>
+
+    <!-- COTIZACIÓN -->
+    <section id="cotizacion" class="cotizacion-section">
+
+        <div class="cotizacion-content">
+
+            <span class="section-label">COMENCEMOS</span>
+
+            <h2>¿Tienes un proyecto en mente?</h2>
+
+            <p>
+                Cuéntame qué necesita tu negocio y trabajemos
+                juntos para convertir tu idea en una solución digital.
+            </p>
+
+            <a href="contacto"
+               class="btn-primary-custom">
+                ✉️ Solicitar cotización
+            </a>
+
+            <span class="cotizacion-email">
+                ariza.developer@gmail.com
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- MODAL -->
+    @if (ServicioSeleccionado != null)
+    {
+        <div class="modal-overlay"
+             @onclick="CerrarDetalles">
+
+            <div class="modal-servicio"
+                 role="dialog"
+                 aria-modal="true"
+                 aria-label="@ServicioSeleccionado.Nombre"
+                 @onclick:stopPropagation="true">
+
+                <button class="modal-close"
+                        aria-label="Cerrar detalles"
+                        @onclick="CerrarDetalles">
+                    ✕
+                </button>
+
+                <div class="modal-icon">
+                    @ServicioSeleccionado.Icono
+                </div>
+
+                <h2>@ServicioSeleccionado.Nombre</h2>
+
+                <p class="modal-descripcion">
+                    @ServicioSeleccionado.Descripcion
+                </p>
+
+                <div class="modal-info">
+                    <div>
+                        <span>Precio desde</span>
+                        <strong>
+                            @ServicioSeleccionado.Precio.ToString("C0",
+                                new System.Globalization.CultureInfo("es-MX"))
+                            MXN
+                        </strong>
+                    </div>
+
+                    <div>
+                        <span>Tiempo estimado</span>
+                        <strong>@ServicioSeleccionado.Tiempo</strong>
+                    </div>
+                </div>
+
+                <h3>Funcionalidades disponibles</h3>
+
+                <ul class="modal-features">
+                    @foreach (var caracteristica in ServicioSeleccionado.Caracteristicas)
+                    {
+                        <li>✓ @caracteristica</li>
+                    }
+                </ul>
+
+                <a href="contacto"
+                   class="btn-primary-custom">
+                    Solicitar cotización
+                </a>
+
+            </div>
+        </div>
+    }
+
+</div>
+
+@code {
+
+    private Servicio? ServicioSeleccionado;
+
+    private void MostrarDetalles(Servicio servicio)
+    {
+        ServicioSeleccionado = servicio;
+    }
+
+    private void CerrarDetalles()
+    {
+        ServicioSeleccionado = null;
+    }
+
+    public class Servicio
+    {
+        public string Nombre { get; set; } = "";
+        public string Icono { get; set; } = "";
+        public string Descripcion { get; set; } = "";
+        public decimal Precio { get; set; }
+        public string Tiempo { get; set; } = "";
+        public List<string> Caracteristicas { get; set; } = new();
+    }
+
+    private List<Servicio> ListaServicios = new()
+    {
+        new Servicio
+        {
+            Nombre = "Página Web Profesional",
+            Icono = "🌐",
+            Descripcion = "Sitios web modernos para promocionar negocios, servicios y marcas.",
+            Precio = 5500,
+            Tiempo = "2 a 3 semanas",
+            Caracteristicas = new()
+            {
+                "Diseño adaptable a dispositivos móviles",
+                "Página de inicio profesional",
+                "Secciones de productos y servicios",
+                "Formulario de contacto",
+                "Integración con redes sociales",
+                "Optimización SEO básica",
+                "Galería de imágenes",
+                "Publicación en hosting compatible"
+            }
+        },
+
+        new Servicio
+        {
+            Nombre = "Tienda en Línea",
+            Icono = "🛒",
+            Descripcion = "Plataformas para mostrar productos y recibir pedidos por internet.",
+            Precio = 12000,
+            Tiempo = "4 a 6 semanas",
+            Caracteristicas = new()
+            {
+                "Catálogo de productos",
+                "Categorías y filtros",
+                "Carrito de compras",
+                "Registro de clientes",
+                "Administración de pedidos",
+                "Panel administrativo",
+                "Control básico de inventario",
+                "Integración de pagos bajo cotización"
+            }
+        },
+
+        new Servicio
+        {
+            Nombre = "Sistema de Punto de Venta",
+            Icono = "🖥️",
+            Descripcion = "Controla ventas, productos, inventario y operaciones comerciales.",
+            Precio = 16000,
+            Tiempo = "5 a 7 semanas",
+            Caracteristicas = new()
+            {
+                "Registro de productos",
+                "Control de inventario",
+                "Registro de ventas",
+                "Administración de clientes",
+                "Descuentos y promociones",
+                "Reportes de ventas",
+                "Usuarios y permisos",
+                "Alertas de inventario",
+                "Lectura de códigos de barras compatible",
+                "Impresión de tickets compatible",
+                "Dashboard administrativo",
+                "Facturación electrónica bajo cotización"
+            }
+        },
+
+        new Servicio
+        {
+            Nombre = "Sistema de Inventarios",
+            Icono = "📦",
+            Descripcion = "Administra existencias, entradas, salidas y movimientos de productos.",
+            Precio = 10000,
+            Tiempo = "3 a 5 semanas",
+            Caracteristicas = new()
+            {
+                "Catálogo de productos",
+                "Entradas y salidas",
+                "Control de existencias",
+                "Administración de categorías",
+                "Registro de proveedores",
+                "Alertas de inventario bajo",
+                "Historial de movimientos",
+                "Reportes de inventario"
+            }
+        },
+
+        new Servicio
+        {
+            Nombre = "Sistema Administrativo",
+            Icono = "📊",
+            Descripcion = "Centraliza la administración y los procesos internos de tu negocio.",
+            Precio = 18000,
+            Tiempo = "5 a 8 semanas",
+            Caracteristicas = new()
+            {
+                "Panel administrativo",
+                "Administración de usuarios",
+                "Roles y permisos",
+                "Gestión de clientes",
+                "Gestión de empleados",
+                "Reportes y estadísticas",
+                "Consultas a base de datos",
+                "Módulos personalizados"
+            }
+        },
+
+        new Servicio
+        {
+            Nombre = "Aplicación Móvil",
+            Icono = "📱",
+            Descripcion = "Aplicaciones móviles personalizadas para ventas, pedidos y operaciones.",
+            Precio = 20000,
+            Tiempo = "6 a 10 semanas",
+            Caracteristicas = new()
+            {
+                "Interfaz móvil personalizada",
+                "Inicio de sesión",
+                "Catálogo de productos",
+                "Registro de pedidos",
+                "Seguimiento de ventas",
+                "Conexión con APIs",
+                "Integración con bases de datos",
+                "Notificaciones bajo cotización",
+                "Publicación en tiendas bajo cotización"
+            }
+        },
+
+        new Servicio
+        {
+            Nombre = "Sistema de Ventas y Pedidos",
+            Icono = "🏪",
+            Descripcion = "Organiza cotizaciones, pedidos y seguimiento comercial.",
+            Precio = 15000,
+            Tiempo = "4 a 7 semanas",
+            Caracteristicas = new()
+            {
+                "Registro de clientes",
+                "Cotizaciones",
+                "Registro de pedidos",
+                "Seguimiento de pedidos",
+                "Administración de vendedores",
+                "Historial de ventas",
+                "Reportes comerciales",
+                "Panel de seguimiento"
+            }
+        },
+
+        new Servicio
+        {
+            Nombre = "Desarrollo e Integración de APIs",
+            Icono = "🔗",
+            Descripcion = "Conecta aplicaciones, servicios y bases de datos.",
+            Precio = 5000,
+            Tiempo = "1 a 3 semanas",
+            Caracteristicas = new()
+            {
+                "Desarrollo de APIs REST",
+                "Integración de servicios SOAP",
+                "Conexión con SQL Server",
+                "Autenticación y autorización",
+                "Intercambio de datos JSON",
+                "Procesamiento de XML",
+                "Integración con sistemas existentes",
+                "Documentación técnica"
+            }
+        }
+    };
+}

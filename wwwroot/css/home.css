@@ -273,3 +273,551 @@
         right: 0.75rem;
         top: 0.5rem;
     }
+
+/* ==========================================
+   ARIZA DEVELOPER
+   HOME RESPONSIVE
+========================================== */
+
+/* CONFIGURACIÓN GENERAL */
+
+.hero,
+.hero * {
+    box-sizing: border-box;
+}
+
+.hero {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    overflow-x: clip;
+}
+
+.main-layout,
+.left-panel,
+.right-panel,
+.hero-content,
+.hero-text,
+.info-card,
+.about-card {
+    min-width: 0;
+}
+
+.hero img {
+    max-width: 100%;
+}
+
+/* ==========================================
+   ESCRITORIO GRANDE
+   1440px EN ADELANTE
+========================================== */
+
+@media (min-width: 1440px) {
+
+    .hero {
+        padding: 85px 35px 100px;
+    }
+
+    .main-layout {
+        width: 100%;
+        max-width: 1650px;
+        grid-template-columns: minmax(0, 2.5fr) minmax(340px, 1fr);
+        gap: 40px;
+    }
+
+    .hero-content {
+        gap: 45px;
+    }
+
+    .profile-image {
+        width: 290px;
+        height: 290px;
+        flex-shrink: 0;
+    }
+
+    .hero-text {
+        flex: 1;
+    }
+
+        .hero-text h1 {
+            font-size: clamp(35px, 3vw, 52px);
+            line-height: 1.15;
+        }
+
+        .hero-text h2 {
+            font-size: 23px;
+            line-height: 1.4;
+        }
+
+        .hero-text p {
+            font-size: 17px;
+        }
+
+    .about-card {
+        width: 100%;
+    }
+
+    .right-panel .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .right-panel .skill-card {
+        padding: 18px 12px;
+        font-size: 13px;
+    }
+}
+
+/* ==========================================
+   LAPTOP
+   1024px - 1439px
+========================================== */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+
+    .hero {
+        padding: 65px 25px 80px;
+    }
+
+    .main-layout {
+        width: 100%;
+        grid-template-columns: minmax(0, 2fr) minmax(270px, 1fr);
+        gap: 25px;
+    }
+
+    .hero-content {
+        gap: 25px;
+        align-items: center;
+    }
+
+    .profile-image {
+        width: clamp(160px, 17vw, 230px);
+        height: clamp(160px, 17vw, 230px);
+        flex-shrink: 0;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(27px, 3vw, 40px);
+        line-height: 1.2;
+    }
+
+    .hero-text h2 {
+        font-size: 19px;
+        line-height: 1.4;
+        margin-bottom: 15px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .badge-role {
+        display: inline-block;
+        font-size: 11px;
+        padding: 8px 13px;
+        margin-bottom: 15px;
+    }
+
+    .about-card {
+        width: 100%;
+        padding: 28px;
+    }
+
+        .about-card h4 {
+            font-size: 23px;
+        }
+
+        .about-card p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+    .info-card {
+        padding: 20px;
+    }
+
+        .info-card h2 {
+            font-size: 21px;
+        }
+
+    .right-panel .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .right-panel .skill-card {
+        padding: 16px 9px;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+}
+
+/* ==========================================
+   TABLET
+   768px - 1023px
+========================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .hero {
+        padding: 55px 28px 80px;
+    }
+
+    .main-layout {
+        width: 100%;
+        max-width: 800px;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .hero-content {
+        flex-direction: row;
+        gap: 30px;
+        align-items: center;
+    }
+
+    .profile-image {
+        width: 220px;
+        height: 220px;
+        flex-shrink: 0;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(30px, 4vw, 40px);
+        line-height: 1.2;
+    }
+
+    .hero-text h2 {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .badge-role {
+        display: inline-block;
+        font-size: 11px;
+        margin-bottom: 15px;
+    }
+
+    .about-card {
+        width: 100%;
+        margin-top: 25px;
+        padding: 30px;
+    }
+
+        .about-card h4 {
+            font-size: 24px;
+        }
+
+        .about-card p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+    .right-panel {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .info-card {
+        padding: 25px;
+    }
+
+    .right-panel .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .right-panel .skill-card {
+        padding: 17px 10px;
+        font-size: 13px;
+    }
+}
+
+/* ==========================================
+   CELULARES
+   HASTA 767px
+========================================== */
+
+@media (max-width: 767px) {
+
+    /* CONTENEDOR PRINCIPAL */
+
+    .hero {
+        min-height: 100dvh;
+        padding: 35px 16px 65px;
+        align-items: flex-start;
+    }
+
+    .main-layout {
+        display: grid;
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .left-panel,
+    .right-panel {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* PERFIL */
+
+    .hero-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .profile-image {
+        width: clamp(160px, 48vw, 220px);
+        height: clamp(160px, 48vw, 220px);
+        flex-shrink: 0;
+        border-radius: 22px;
+        border-width: 3px;
+        box-shadow: 0 12px 35px rgba(56, 189, 248, .22);
+    }
+
+        .profile-image:hover {
+            transform: none;
+        }
+
+    .hero-text {
+        width: 100%;
+        text-align: center;
+    }
+
+    .badge-role {
+        display: inline-block;
+        max-width: 100%;
+        font-size: 10px;
+        letter-spacing: 1px;
+        padding: 9px 15px;
+        margin-bottom: 20px;
+        line-height: 1.5;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(27px, 7vw, 38px);
+        line-height: 1.2;
+        font-weight: 800;
+        margin: 0 0 15px;
+        overflow-wrap: break-word;
+    }
+
+    .hero-text h2 {
+        font-size: clamp(17px, 4.5vw, 22px);
+        line-height: 1.4;
+        margin-bottom: 20px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: #cbd5e1;
+        margin: 0;
+        text-align: center;
+    }
+
+    /* TARJETAS SOBRE MÍ */
+
+    .about-card {
+        width: 100%;
+        margin-top: 25px;
+        padding: 25px 20px;
+        border-radius: 20px;
+    }
+
+        .about-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .about-card h4 {
+            font-size: 18px;
+            line-height: 1.5;
+            margin: 20px 0 10px;
+        }
+
+        .about-card p {
+            font-size: 14px;
+            line-height: 1.85;
+            margin-bottom: 12px;
+            color: #e2e8f0;
+        }
+
+    /* PANEL DERECHO */
+
+    .right-panel {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .info-card {
+        width: 100%;
+        padding: 24px 20px;
+        border-radius: 20px;
+    }
+
+        .info-card h2 {
+            font-size: 21px;
+            margin-bottom: 20px;
+            color: #f8fafc;
+        }
+
+    /* NAVEGACIÓN TIPO APP */
+
+    .right-panel .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .right-panel .skill-card {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 75px;
+        padding: 15px 10px;
+        border-radius: 15px;
+        font-size: 13px;
+        line-height: 1.4;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+        .right-panel .skill-card:hover {
+            transform: none;
+        }
+
+    .right-panel .skill-link {
+        min-height: 75px;
+        border: 1px solid rgba(56, 189, 248, .15);
+    }
+
+        .right-panel .skill-link:active {
+            background: #0284c7;
+            transform: scale(.98);
+        }
+
+    /* BOTONES */
+
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+        .buttons .btn-primary,
+        .buttons .btn-secondary {
+            width: 100%;
+            min-height: 48px;
+            margin-right: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+        }
+}
+
+/* ==========================================
+   CELULARES PEQUEÑOS
+   320px - 374px
+========================================== */
+
+@media (max-width: 374px) {
+
+    .hero {
+        padding: 25px 12px 50px;
+    }
+
+    .profile-image {
+        width: 155px;
+        height: 155px;
+    }
+
+    .hero-text h1 {
+        font-size: 26px;
+    }
+
+    .hero-text h2 {
+        font-size: 17px;
+    }
+
+    .hero-text p {
+        font-size: 13px;
+    }
+
+    .about-card {
+        padding: 20px 16px;
+    }
+
+        .about-card h3 {
+            font-size: 20px;
+        }
+
+        .about-card h4 {
+            font-size: 17px;
+        }
+
+        .about-card p {
+            font-size: 13px;
+        }
+
+    .info-card {
+        padding: 20px 15px;
+    }
+
+    .right-panel .skills-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .right-panel .skill-card {
+        min-height: 55px;
+        font-size: 13px;
+    }
+}
+
+/* ==========================================
+   DISPOSITIVOS TÁCTILES
+========================================== */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .profile-image:hover,
+    .skill-card:hover {
+        transform: none;
+    }
+
+    .skill-link {
+        touch-action: manipulation;
+    }
+}
+
+/* ==========================================
+   MOVIMIENTO REDUCIDO
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero *,
+    .hero *::before,
+    .hero *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

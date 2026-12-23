@@ -562,3 +562,609 @@
         font-size: .95rem;
     }
 }
+
+/* ==========================================
+   ARIZA DEVELOPER
+   EXPERIENCIA RESPONSIVE PROFESIONAL
+========================================== */
+
+/* CONFIGURACIÓN GENERAL */
+
+.experience-page,
+.experience-page *,
+.experience-page *::before,
+.experience-page *::after {
+    box-sizing: border-box;
+}
+
+.experience-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+}
+
+.experience-container,
+.experience-header,
+.experience-heading,
+.experience-timeline,
+.timeline-item,
+.experience-card,
+.experience-card-header,
+.experience-card-header > div {
+    min-width: 0;
+}
+
+.experience-page h1,
+.experience-page h2,
+.experience-page h3,
+.experience-page h4,
+.experience-page p,
+.experience-page li {
+    overflow-wrap: break-word;
+}
+
+.experience-page a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+    .experience-page a:focus-visible {
+        outline: 3px solid #38bdf8;
+        outline-offset: 3px;
+    }
+
+/* ==========================================
+   ESCRITORIO GRANDE
+   1440px EN ADELANTE
+========================================== */
+
+@media (min-width: 1440px) {
+
+    .experience-page {
+        padding: 85px 35px 120px;
+    }
+
+    .experience-container {
+        max-width: 1400px;
+    }
+
+    .experience-header {
+        margin-bottom: 75px;
+    }
+
+    .experience-heading {
+        margin-top: 65px;
+    }
+
+        .experience-heading h1 {
+            font-size: 3.6rem;
+        }
+
+        .experience-heading p {
+            font-size: 1.15rem;
+            max-width: 900px;
+        }
+
+    .experience-timeline {
+        padding-left: 55px;
+        margin-left: 15px;
+    }
+
+    .timeline-dot {
+        left: -66.5px;
+    }
+
+    .experience-card {
+        padding: 45px;
+    }
+
+    .experience-card-header {
+        flex-direction: row;
+        gap: 30px;
+    }
+
+        .experience-card-header h2 {
+            font-size: 2.1rem;
+        }
+
+        .experience-card-header h3 {
+            font-size: 1.3rem;
+        }
+
+    .experience-description {
+        font-size: 1.1rem;
+    }
+
+    .experience-list li {
+        font-size: 1.05rem;
+    }
+}
+
+/* ==========================================
+   LAPTOP
+   1024px - 1439px
+========================================== */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+
+    .experience-page {
+        padding: 65px 25px 100px;
+    }
+
+    .experience-container {
+        max-width: 1200px;
+    }
+
+    .experience-header {
+        margin-bottom: 60px;
+    }
+
+    .experience-heading {
+        margin-top: 50px;
+    }
+
+        .experience-heading h1 {
+            font-size: clamp(38px, 4vw, 52px);
+        }
+
+        .experience-heading p {
+            font-size: 17px;
+            max-width: 800px;
+        }
+
+    .experience-timeline {
+        padding-left: 45px;
+        margin-left: 12px;
+    }
+
+    .timeline-dot {
+        left: -56.5px;
+    }
+
+    .experience-card {
+        padding: 35px;
+    }
+
+    .experience-card-header {
+        gap: 20px;
+    }
+
+        .experience-card-header h2 {
+            font-size: 29px;
+        }
+
+        .experience-card-header h3 {
+            font-size: 19px;
+        }
+
+    .experience-date {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .experience-description {
+        font-size: 16px;
+    }
+
+    .experience-list li {
+        font-size: 15px;
+    }
+
+    .experience-technologies {
+        gap: 10px;
+    }
+
+        .experience-technologies span {
+            padding: 9px 14px;
+            font-size: 13px;
+        }
+}
+
+/* ==========================================
+   TABLET
+   768px - 1023px
+========================================== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .experience-page {
+        padding: 55px 28px 90px;
+    }
+
+    .experience-container {
+        max-width: 850px;
+    }
+
+    .experience-header {
+        margin-bottom: 55px;
+    }
+
+    .experience-heading {
+        margin-top: 45px;
+    }
+
+        .experience-heading h1 {
+            font-size: 43px;
+            line-height: 1.2;
+        }
+
+        .experience-heading p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+    .experience-timeline {
+        padding-left: 40px;
+        margin-left: 12px;
+    }
+
+    .timeline-dot {
+        left: -51.5px;
+    }
+
+    .experience-card {
+        padding: 30px;
+    }
+
+    .experience-card-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+        .experience-card-header h2 {
+            font-size: 28px;
+        }
+
+        .experience-card-header h3 {
+            font-size: 19px;
+        }
+
+    .experience-date {
+        align-self: flex-start;
+        font-size: 13px;
+        padding: 10px 16px;
+    }
+
+    .experience-description {
+        font-size: 16px;
+    }
+
+    .experience-list li {
+        font-size: 15px;
+    }
+
+    .experience-technologies {
+        gap: 10px;
+    }
+
+        .experience-technologies span {
+            font-size: 13px;
+            padding: 9px 14px;
+        }
+}
+
+/* ==========================================
+   CELULARES
+   HASTA 767px
+========================================== */
+
+@media (max-width: 767px) {
+
+    /* CONTENEDOR PRINCIPAL */
+
+    .experience-page {
+        min-height: 100dvh;
+        padding: 22px 16px 70px;
+    }
+
+    .experience-container {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    /* ENCABEZADO */
+
+    .experience-header {
+        margin-bottom: 40px;
+    }
+
+    .back-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 11px 16px;
+        border-radius: 12px;
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+        .back-button:hover {
+            transform: none;
+        }
+
+        .back-button:active {
+            background: #38bdf8;
+            color: #000;
+            transform: scale(.98);
+        }
+
+    .experience-heading {
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    .experience-badge {
+        max-width: 100%;
+        padding: 9px 15px;
+        font-size: 10px;
+        letter-spacing: 1px;
+        line-height: 1.5;
+    }
+
+    .experience-heading h1 {
+        font-size: clamp(29px, 7vw, 38px);
+        line-height: 1.2;
+        font-weight: 800;
+        margin: 22px 0 18px;
+    }
+
+    .experience-heading p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: #cbd5e1;
+        margin: 0 auto;
+    }
+
+    /* LÍNEA DE TIEMPO */
+
+    .experience-timeline {
+        position: relative;
+        padding-left: 23px;
+        margin-left: 7px;
+        border-left: 2px solid rgba(56, 189, 248, .45);
+    }
+
+    .timeline-item {
+        position: relative;
+        margin-bottom: 25px;
+    }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+    .timeline-dot {
+        position: absolute;
+        width: 13px;
+        height: 13px;
+        left: -30.5px;
+        top: 28px;
+        border-radius: 50%;
+        background: #38bdf8;
+        box-shadow: 0 0 12px rgba(56, 189, 248, .65);
+    }
+
+    /* TARJETAS TIPO APP */
+
+    .experience-card {
+        width: 100%;
+        min-width: 0;
+        padding: 23px 19px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+    }
+
+        .experience-card:hover {
+            transform: none;
+        }
+
+    /* ENCABEZADO DE TARJETA */
+
+    .experience-card-header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .company-type {
+        display: inline-block;
+        font-size: 10px;
+        letter-spacing: .7px;
+        line-height: 1.5;
+        margin-bottom: 7px;
+    }
+
+    .experience-card-header h2 {
+        font-size: 24px;
+        line-height: 1.3;
+        margin: 8px 0;
+    }
+
+    .experience-card-header h3 {
+        font-size: 16px;
+        line-height: 1.5;
+        font-weight: 500;
+        margin: 0;
+    }
+
+    /* FECHAS */
+
+    .experience-date {
+        display: inline-flex;
+        align-items: center;
+        align-self: flex-start;
+        max-width: 100%;
+        padding: 9px 14px;
+        border-radius: 25px;
+        font-size: 12px;
+        line-height: 1.4;
+        white-space: normal;
+    }
+
+    /* DESCRIPCIÓN */
+
+    .experience-description {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 25px;
+        color: #cbd5e1;
+    }
+
+    /* SUBTÍTULOS */
+
+    .experience-card h4 {
+        font-size: 16px;
+        line-height: 1.4;
+        margin-bottom: 17px;
+    }
+
+    /* RESPONSABILIDADES */
+
+    .experience-list {
+        padding-left: 19px;
+        margin-bottom: 25px;
+    }
+
+        .experience-list li {
+            font-size: 13px;
+            line-height: 1.75;
+            margin-bottom: 12px;
+            padding-left: 3px;
+        }
+
+    /* TECNOLOGÍAS */
+
+    .experience-technologies {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 25px;
+    }
+
+        .experience-technologies span {
+            display: inline-flex;
+            align-items: center;
+            max-width: 100%;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            line-height: 1.4;
+            overflow-wrap: anywhere;
+        }
+
+            .experience-technologies span:hover {
+                transform: none;
+            }
+
+    /* PIE DE PÁGINA */
+
+    .experience-footer {
+        margin-top: 40px;
+        font-size: 13px;
+    }
+}
+
+/* ==========================================
+   CELULARES PEQUEÑOS
+   320px - 374px
+========================================== */
+
+@media (max-width: 374px) {
+
+    .experience-page {
+        padding: 18px 10px 55px;
+    }
+
+    .experience-heading {
+        margin-top: 30px;
+    }
+
+        .experience-heading h1 {
+            font-size: 27px;
+        }
+
+        .experience-heading p {
+            font-size: 13px;
+        }
+
+    .experience-badge {
+        font-size: 9px;
+        padding: 9px 12px;
+    }
+
+    .experience-timeline {
+        padding-left: 19px;
+        margin-left: 6px;
+    }
+
+    .timeline-dot {
+        left: -25.5px;
+        width: 12px;
+        height: 12px;
+    }
+
+    .experience-card {
+        padding: 19px 15px;
+        border-radius: 17px;
+    }
+
+    .experience-card-header h2 {
+        font-size: 22px;
+    }
+
+    .experience-card-header h3 {
+        font-size: 15px;
+    }
+
+    .experience-description {
+        font-size: 13px;
+    }
+
+    .experience-list {
+        padding-left: 17px;
+    }
+
+        .experience-list li {
+            font-size: 12px;
+        }
+
+    .experience-technologies span {
+        font-size: 10px;
+        padding: 7px 10px;
+    }
+}
+
+/* ==========================================
+   DISPOSITIVOS TÁCTILES
+========================================== */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .experience-card:hover,
+    .experience-technologies span:hover,
+    .back-button:hover {
+        transform: none;
+    }
+
+    .back-button {
+        touch-action: manipulation;
+    }
+}
+
+/* ==========================================
+   MOVIMIENTO REDUCIDO
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .experience-page *,
+    .experience-page *::before,
+    .experience-page *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
